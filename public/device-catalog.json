@@ -1,0 +1,5624 @@
+[
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S6",
+    "name": "Samsung Galaxy S6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S6 edge",
+    "name": "Samsung Galaxy S6 edge",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S7",
+    "name": "Samsung Galaxy S7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S7 edge",
+    "name": "Samsung Galaxy S7 edge",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S8",
+    "name": "Samsung Galaxy S8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S8+",
+    "name": "Samsung Galaxy S8+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S9",
+    "name": "Samsung Galaxy S9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S9+",
+    "name": "Samsung Galaxy S9+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S10e",
+    "name": "Samsung Galaxy S10e",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S10",
+    "name": "Samsung Galaxy S10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S10+",
+    "name": "Samsung Galaxy S10+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S20",
+    "name": "Samsung Galaxy S20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S20+",
+    "name": "Samsung Galaxy S20+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S20 Ultra",
+    "name": "Samsung Galaxy S20 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S20 FE",
+    "name": "Samsung Galaxy S20 FE",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S21",
+    "name": "Samsung Galaxy S21",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S21+",
+    "name": "Samsung Galaxy S21+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S21 Ultra",
+    "name": "Samsung Galaxy S21 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S21 FE",
+    "name": "Samsung Galaxy S21 FE",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S22",
+    "name": "Samsung Galaxy S22",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S22+",
+    "name": "Samsung Galaxy S22+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S22 Ultra",
+    "name": "Samsung Galaxy S22 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S23",
+    "name": "Samsung Galaxy S23",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S23+",
+    "name": "Samsung Galaxy S23+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S23 Ultra",
+    "name": "Samsung Galaxy S23 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S23 FE",
+    "name": "Samsung Galaxy S23 FE",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S24",
+    "name": "Samsung Galaxy S24",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S24+",
+    "name": "Samsung Galaxy S24+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S24 Ultra",
+    "name": "Samsung Galaxy S24 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S24 FE",
+    "name": "Samsung Galaxy S24 FE",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S25",
+    "name": "Samsung Galaxy S25",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S25+",
+    "name": "Samsung Galaxy S25+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy S25 Ultra",
+    "name": "Samsung Galaxy S25 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Note 8",
+    "name": "Samsung Galaxy Note 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Note 9",
+    "name": "Samsung Galaxy Note 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Note 10",
+    "name": "Samsung Galaxy Note 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Note 10+",
+    "name": "Samsung Galaxy Note 10+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Note 20",
+    "name": "Samsung Galaxy Note 20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Note 20 Ultra",
+    "name": "Samsung Galaxy Note 20 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Z Flip",
+    "name": "Samsung Galaxy Z Flip",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Z Flip3",
+    "name": "Samsung Galaxy Z Flip3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Z Flip4",
+    "name": "Samsung Galaxy Z Flip4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Z Flip5",
+    "name": "Samsung Galaxy Z Flip5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Z Flip6",
+    "name": "Samsung Galaxy Z Flip6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Z Fold2",
+    "name": "Samsung Galaxy Z Fold2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Z Fold3",
+    "name": "Samsung Galaxy Z Fold3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Z Fold4",
+    "name": "Samsung Galaxy Z Fold4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Z Fold5",
+    "name": "Samsung Galaxy Z Fold5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy Z Fold6",
+    "name": "Samsung Galaxy Z Fold6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A10",
+    "name": "Samsung Galaxy A10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A10s",
+    "name": "Samsung Galaxy A10s",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A12",
+    "name": "Samsung Galaxy A12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A13",
+    "name": "Samsung Galaxy A13",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A14",
+    "name": "Samsung Galaxy A14",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A15",
+    "name": "Samsung Galaxy A15",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A16",
+    "name": "Samsung Galaxy A16",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A20",
+    "name": "Samsung Galaxy A20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A21s",
+    "name": "Samsung Galaxy A21s",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A22",
+    "name": "Samsung Galaxy A22",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A23",
+    "name": "Samsung Galaxy A23",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A24",
+    "name": "Samsung Galaxy A24",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A25",
+    "name": "Samsung Galaxy A25",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A30",
+    "name": "Samsung Galaxy A30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A31",
+    "name": "Samsung Galaxy A31",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A32",
+    "name": "Samsung Galaxy A32",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A33",
+    "name": "Samsung Galaxy A33",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A34",
+    "name": "Samsung Galaxy A34",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A35",
+    "name": "Samsung Galaxy A35",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A50",
+    "name": "Samsung Galaxy A50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A51",
+    "name": "Samsung Galaxy A51",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A52",
+    "name": "Samsung Galaxy A52",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A52s",
+    "name": "Samsung Galaxy A52s",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A53",
+    "name": "Samsung Galaxy A53",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A54",
+    "name": "Samsung Galaxy A54",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A55",
+    "name": "Samsung Galaxy A55",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A70",
+    "name": "Samsung Galaxy A70",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A71",
+    "name": "Samsung Galaxy A71",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A72",
+    "name": "Samsung Galaxy A72",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy A73",
+    "name": "Samsung Galaxy A73",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M12",
+    "name": "Samsung Galaxy M12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M13",
+    "name": "Samsung Galaxy M13",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M14",
+    "name": "Samsung Galaxy M14",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M21",
+    "name": "Samsung Galaxy M21",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M23",
+    "name": "Samsung Galaxy M23",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M31",
+    "name": "Samsung Galaxy M31",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M32",
+    "name": "Samsung Galaxy M32",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M33",
+    "name": "Samsung Galaxy M33",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M34",
+    "name": "Samsung Galaxy M34",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M51",
+    "name": "Samsung Galaxy M51",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M52",
+    "name": "Samsung Galaxy M52",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M53",
+    "name": "Samsung Galaxy M53",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy M54",
+    "name": "Samsung Galaxy M54",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy F12",
+    "name": "Samsung Galaxy F12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy F13",
+    "name": "Samsung Galaxy F13",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy F14",
+    "name": "Samsung Galaxy F14",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy F22",
+    "name": "Samsung Galaxy F22",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy F23",
+    "name": "Samsung Galaxy F23",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy F34",
+    "name": "Samsung Galaxy F34",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy F41",
+    "name": "Samsung Galaxy F41",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy J2 Core",
+    "name": "Samsung Galaxy J2 Core",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy J4",
+    "name": "Samsung Galaxy J4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy J6",
+    "name": "Samsung Galaxy J6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Samsung",
+    "model": "Galaxy J7 Prime",
+    "name": "Samsung Galaxy J7 Prime",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 5",
+    "name": "Xiaomi Mi 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 5s",
+    "name": "Xiaomi Mi 5s",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 6",
+    "name": "Xiaomi Mi 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 8",
+    "name": "Xiaomi Mi 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 8 Lite",
+    "name": "Xiaomi Mi 8 Lite",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 9",
+    "name": "Xiaomi Mi 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 9T",
+    "name": "Xiaomi Mi 9T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 9T Pro",
+    "name": "Xiaomi Mi 9T Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 10",
+    "name": "Xiaomi Mi 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 10 Pro",
+    "name": "Xiaomi Mi 10 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 10T",
+    "name": "Xiaomi Mi 10T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 10T Pro",
+    "name": "Xiaomi Mi 10T Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 11",
+    "name": "Xiaomi Mi 11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 11 Lite",
+    "name": "Xiaomi Mi 11 Lite",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Mi 11 Ultra",
+    "name": "Xiaomi Mi 11 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 11T",
+    "name": "Xiaomi 11T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 11T Pro",
+    "name": "Xiaomi 11T Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 12",
+    "name": "Xiaomi 12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 12 Pro",
+    "name": "Xiaomi 12 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 12 Lite",
+    "name": "Xiaomi 12 Lite",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 12T",
+    "name": "Xiaomi 12T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 12T Pro",
+    "name": "Xiaomi 12T Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 13",
+    "name": "Xiaomi 13",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 13 Pro",
+    "name": "Xiaomi 13 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 13 Ultra",
+    "name": "Xiaomi 13 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 13T",
+    "name": "Xiaomi 13T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 13T Pro",
+    "name": "Xiaomi 13T Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 14",
+    "name": "Xiaomi 14",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 14 Ultra",
+    "name": "Xiaomi 14 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Xiaomi",
+    "model": "Xiaomi 14T Pro",
+    "name": "Xiaomi 14T Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 2",
+    "name": "Xiaomi Redmi 2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 3",
+    "name": "Xiaomi Redmi 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 3S",
+    "name": "Xiaomi Redmi 3S",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 4",
+    "name": "Xiaomi Redmi 4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 4A",
+    "name": "Xiaomi Redmi 4A",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 4X",
+    "name": "Xiaomi Redmi 4X",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 5",
+    "name": "Xiaomi Redmi 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 5A",
+    "name": "Xiaomi Redmi 5A",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 5 Plus",
+    "name": "Xiaomi Redmi 5 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 6",
+    "name": "Xiaomi Redmi 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 6A",
+    "name": "Xiaomi Redmi 6A",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 6 Pro",
+    "name": "Xiaomi Redmi 6 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 7",
+    "name": "Xiaomi Redmi 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 7A",
+    "name": "Xiaomi Redmi 7A",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 8",
+    "name": "Xiaomi Redmi 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 8A",
+    "name": "Xiaomi Redmi 8A",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 9",
+    "name": "Xiaomi Redmi 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 9A",
+    "name": "Xiaomi Redmi 9A",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 9C",
+    "name": "Xiaomi Redmi 9C",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 9T",
+    "name": "Xiaomi Redmi 9T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 10",
+    "name": "Xiaomi Redmi 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 10A",
+    "name": "Xiaomi Redmi 10A",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 10C",
+    "name": "Xiaomi Redmi 10C",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 12",
+    "name": "Xiaomi Redmi 12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 12 5G",
+    "name": "Xiaomi Redmi 12 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 13",
+    "name": "Xiaomi Redmi 13",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 13C",
+    "name": "Xiaomi Redmi 13C",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 13C 5G",
+    "name": "Xiaomi Redmi 13C 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi 14C",
+    "name": "Xiaomi Redmi 14C",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 7",
+    "name": "Xiaomi Redmi Note 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 7 Pro",
+    "name": "Xiaomi Redmi Note 7 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 8",
+    "name": "Xiaomi Redmi Note 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 8 Pro",
+    "name": "Xiaomi Redmi Note 8 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 9",
+    "name": "Xiaomi Redmi Note 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 9S",
+    "name": "Xiaomi Redmi Note 9S",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 9 Pro",
+    "name": "Xiaomi Redmi Note 9 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 10",
+    "name": "Xiaomi Redmi Note 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 10S",
+    "name": "Xiaomi Redmi Note 10S",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 10 Pro",
+    "name": "Xiaomi Redmi Note 10 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 11",
+    "name": "Xiaomi Redmi Note 11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 11S",
+    "name": "Xiaomi Redmi Note 11S",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 11 Pro",
+    "name": "Xiaomi Redmi Note 11 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 12",
+    "name": "Xiaomi Redmi Note 12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 12 5G",
+    "name": "Xiaomi Redmi Note 12 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 12 Pro",
+    "name": "Xiaomi Redmi Note 12 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 12 Pro+",
+    "name": "Xiaomi Redmi Note 12 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 13",
+    "name": "Xiaomi Redmi Note 13",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 13 5G",
+    "name": "Xiaomi Redmi Note 13 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 13 Pro",
+    "name": "Xiaomi Redmi Note 13 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 13 Pro+",
+    "name": "Xiaomi Redmi Note 13 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 14",
+    "name": "Xiaomi Redmi Note 14",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 14 5G",
+    "name": "Xiaomi Redmi Note 14 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 14 Pro",
+    "name": "Xiaomi Redmi Note 14 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi Note 14 Pro+",
+    "name": "Xiaomi Redmi Note 14 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi K20",
+    "name": "Xiaomi Redmi K20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi K20 Pro",
+    "name": "Xiaomi Redmi K20 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi K30",
+    "name": "Xiaomi Redmi K30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi K30 Pro",
+    "name": "Xiaomi Redmi K30 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi K40",
+    "name": "Xiaomi Redmi K40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi K50",
+    "name": "Xiaomi Redmi K50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi K60",
+    "name": "Xiaomi Redmi K60",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi K70",
+    "name": "Xiaomi Redmi K70",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi A1",
+    "name": "Xiaomi Redmi A1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi A2",
+    "name": "Xiaomi Redmi A2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi A3",
+    "name": "Xiaomi Redmi A3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Redmi A3x",
+    "name": "Xiaomi Redmi A3x",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO F1",
+    "name": "POCO F1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO F2 Pro",
+    "name": "POCO F2 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO F3",
+    "name": "POCO F3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO F4",
+    "name": "POCO F4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO F4 GT",
+    "name": "POCO F4 GT",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO F5",
+    "name": "POCO F5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO F5 Pro",
+    "name": "POCO F5 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO F6",
+    "name": "POCO F6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO F6 Pro",
+    "name": "POCO F6 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X2",
+    "name": "POCO X2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X3",
+    "name": "POCO X3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X3 NFC",
+    "name": "POCO X3 NFC",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X3 Pro",
+    "name": "POCO X3 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X4 Pro 5G",
+    "name": "POCO X4 Pro 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X4 GT",
+    "name": "POCO X4 GT",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X5 5G",
+    "name": "POCO X5 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X5 Pro 5G",
+    "name": "POCO X5 Pro 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X6 5G",
+    "name": "POCO X6 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X6 Pro",
+    "name": "POCO X6 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X7",
+    "name": "POCO X7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO X7 Pro",
+    "name": "POCO X7 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO M2",
+    "name": "POCO M2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO M2 Pro",
+    "name": "POCO M2 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO M3",
+    "name": "POCO M3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO M3 Pro 5G",
+    "name": "POCO M3 Pro 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO M4 Pro",
+    "name": "POCO M4 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO M5",
+    "name": "POCO M5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO M5s",
+    "name": "POCO M5s",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO M6 Pro",
+    "name": "POCO M6 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO C3",
+    "name": "POCO C3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "POCO",
+    "model": "POCO C65",
+    "name": "POCO C65",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Phantom X",
+    "name": "Tecno Phantom X",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Phantom X2",
+    "name": "Tecno Phantom X2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Phantom X2 Pro",
+    "name": "Tecno Phantom X2 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Phantom V Fold",
+    "name": "Tecno Phantom V Fold",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Phantom V Flip",
+    "name": "Tecno Phantom V Flip",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 12",
+    "name": "Tecno Camon 12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 12 Pro",
+    "name": "Tecno Camon 12 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 15",
+    "name": "Tecno Camon 15",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 16",
+    "name": "Tecno Camon 16",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 16 Premier",
+    "name": "Tecno Camon 16 Premier",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 17",
+    "name": "Tecno Camon 17",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 18",
+    "name": "Tecno Camon 18",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 18 Premier",
+    "name": "Tecno Camon 18 Premier",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 19",
+    "name": "Tecno Camon 19",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 19 Pro",
+    "name": "Tecno Camon 19 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 20",
+    "name": "Tecno Camon 20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 20 Pro",
+    "name": "Tecno Camon 20 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 20 Premier",
+    "name": "Tecno Camon 20 Premier",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 30",
+    "name": "Tecno Camon 30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 30 Pro",
+    "name": "Tecno Camon 30 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Camon 30 Premier",
+    "name": "Tecno Camon 30 Premier",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 4",
+    "name": "Tecno Spark 4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 5",
+    "name": "Tecno Spark 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 6",
+    "name": "Tecno Spark 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 7",
+    "name": "Tecno Spark 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 8",
+    "name": "Tecno Spark 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 9",
+    "name": "Tecno Spark 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 10",
+    "name": "Tecno Spark 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 10 Pro",
+    "name": "Tecno Spark 10 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 20",
+    "name": "Tecno Spark 20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 20 Pro",
+    "name": "Tecno Spark 20 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 30",
+    "name": "Tecno Spark 30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Spark 30 Pro",
+    "name": "Tecno Spark 30 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pop 5",
+    "name": "Tecno Pop 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pop 6",
+    "name": "Tecno Pop 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pop 7",
+    "name": "Tecno Pop 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pop 8",
+    "name": "Tecno Pop 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pova 2",
+    "name": "Tecno Pova 2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pova 3",
+    "name": "Tecno Pova 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pova 4",
+    "name": "Tecno Pova 4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pova 4 Pro",
+    "name": "Tecno Pova 4 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pova 5",
+    "name": "Tecno Pova 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pova 5 Pro",
+    "name": "Tecno Pova 5 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pova 6",
+    "name": "Tecno Pova 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pova 6 Neo",
+    "name": "Tecno Pova 6 Neo",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Tecno",
+    "model": "Pova 6 Pro",
+    "name": "Tecno Pova 6 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Zero 8",
+    "name": "Infinix Zero 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Zero 8i",
+    "name": "Infinix Zero 8i",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Zero X",
+    "name": "Infinix Zero X",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Zero X Pro",
+    "name": "Infinix Zero X Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Zero X Neo",
+    "name": "Infinix Zero X Neo",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Zero 5G 2022",
+    "name": "Infinix Zero 5G 2022",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Zero 5G 2023",
+    "name": "Infinix Zero 5G 2023",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Zero 20",
+    "name": "Infinix Zero 20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Zero 30",
+    "name": "Infinix Zero 30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Zero 30 5G",
+    "name": "Infinix Zero 30 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Zero 40",
+    "name": "Infinix Zero 40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 9",
+    "name": "Infinix Hot 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 10",
+    "name": "Infinix Hot 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 10 Play",
+    "name": "Infinix Hot 10 Play",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 11",
+    "name": "Infinix Hot 11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 11S",
+    "name": "Infinix Hot 11S",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 12",
+    "name": "Infinix Hot 12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 12 Play",
+    "name": "Infinix Hot 12 Play",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 12 Pro",
+    "name": "Infinix Hot 12 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 20",
+    "name": "Infinix Hot 20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 20 Play",
+    "name": "Infinix Hot 20 Play",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 20S",
+    "name": "Infinix Hot 20S",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 30",
+    "name": "Infinix Hot 30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 30i",
+    "name": "Infinix Hot 30i",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 30 Play",
+    "name": "Infinix Hot 30 Play",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 40",
+    "name": "Infinix Hot 40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 40i",
+    "name": "Infinix Hot 40i",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 40 Pro",
+    "name": "Infinix Hot 40 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 50",
+    "name": "Infinix Hot 50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 50i",
+    "name": "Infinix Hot 50i",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Hot 50 Pro+",
+    "name": "Infinix Hot 50 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 8",
+    "name": "Infinix Note 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 10",
+    "name": "Infinix Note 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 11",
+    "name": "Infinix Note 11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 11 Pro",
+    "name": "Infinix Note 11 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 12",
+    "name": "Infinix Note 12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 12 Pro",
+    "name": "Infinix Note 12 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 12 VIP",
+    "name": "Infinix Note 12 VIP",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 30",
+    "name": "Infinix Note 30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 30 Pro",
+    "name": "Infinix Note 30 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 30 VIP",
+    "name": "Infinix Note 30 VIP",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 40",
+    "name": "Infinix Note 40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 40 Pro",
+    "name": "Infinix Note 40 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Note 40 Pro+",
+    "name": "Infinix Note 40 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Smart 5",
+    "name": "Infinix Smart 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Smart 6",
+    "name": "Infinix Smart 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Smart 7",
+    "name": "Infinix Smart 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Smart 7 HD",
+    "name": "Infinix Smart 7 HD",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Smart 8",
+    "name": "Infinix Smart 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Smart 8 HD",
+    "name": "Infinix Smart 8 HD",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Infinix",
+    "model": "Smart 9",
+    "name": "Infinix Smart 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X2",
+    "name": "OPPO Find X2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X2 Pro",
+    "name": "OPPO Find X2 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X3",
+    "name": "OPPO Find X3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X3 Pro",
+    "name": "OPPO Find X3 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X5",
+    "name": "OPPO Find X5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X5 Pro",
+    "name": "OPPO Find X5 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X6",
+    "name": "OPPO Find X6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X6 Pro",
+    "name": "OPPO Find X6 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X7",
+    "name": "OPPO Find X7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X7 Ultra",
+    "name": "OPPO Find X7 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X8",
+    "name": "OPPO Find X8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find X8 Pro",
+    "name": "OPPO Find X8 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find N",
+    "name": "OPPO Find N",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find N2",
+    "name": "OPPO Find N2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find N2 Flip",
+    "name": "OPPO Find N2 Flip",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find N3",
+    "name": "OPPO Find N3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Find N3 Flip",
+    "name": "OPPO Find N3 Flip",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno2",
+    "name": "OPPO Reno2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno2 F",
+    "name": "OPPO Reno2 F",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno3",
+    "name": "OPPO Reno3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno3 Pro",
+    "name": "OPPO Reno3 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno4",
+    "name": "OPPO Reno4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno4 Pro",
+    "name": "OPPO Reno4 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno5",
+    "name": "OPPO Reno5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno5 Pro",
+    "name": "OPPO Reno5 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno6",
+    "name": "OPPO Reno6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno6 Pro",
+    "name": "OPPO Reno6 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno7",
+    "name": "OPPO Reno7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno7 Pro",
+    "name": "OPPO Reno7 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno8",
+    "name": "OPPO Reno8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno8 Pro",
+    "name": "OPPO Reno8 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno9",
+    "name": "OPPO Reno9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno10",
+    "name": "OPPO Reno10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno10 Pro",
+    "name": "OPPO Reno10 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno11",
+    "name": "OPPO Reno11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno11 Pro",
+    "name": "OPPO Reno11 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno12",
+    "name": "OPPO Reno12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "Reno12 Pro",
+    "name": "OPPO Reno12 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A12",
+    "name": "OPPO A12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A15",
+    "name": "OPPO A15",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A16",
+    "name": "OPPO A16",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A17",
+    "name": "OPPO A17",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A31",
+    "name": "OPPO A31",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A53",
+    "name": "OPPO A53",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A54",
+    "name": "OPPO A54",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A57",
+    "name": "OPPO A57",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A74",
+    "name": "OPPO A74",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A76",
+    "name": "OPPO A76",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A78",
+    "name": "OPPO A78",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OPPO",
+    "model": "A96",
+    "name": "OPPO A96",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X50",
+    "name": "vivo X50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X50 Pro",
+    "name": "vivo X50 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X60",
+    "name": "vivo X60",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X60 Pro",
+    "name": "vivo X60 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X70",
+    "name": "vivo X70",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X70 Pro",
+    "name": "vivo X70 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X80",
+    "name": "vivo X80",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X80 Pro",
+    "name": "vivo X80 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X90",
+    "name": "vivo X90",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X90 Pro",
+    "name": "vivo X90 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X90 Pro+",
+    "name": "vivo X90 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X100",
+    "name": "vivo X100",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X100 Pro",
+    "name": "vivo X100 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X100 Ultra",
+    "name": "vivo X100 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X200",
+    "name": "vivo X200",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "X200 Pro",
+    "name": "vivo X200 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V15",
+    "name": "vivo V15",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V17",
+    "name": "vivo V17",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V19",
+    "name": "vivo V19",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V20",
+    "name": "vivo V20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V21",
+    "name": "vivo V21",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V23",
+    "name": "vivo V23",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V25",
+    "name": "vivo V25",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V27",
+    "name": "vivo V27",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V29",
+    "name": "vivo V29",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V30",
+    "name": "vivo V30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V30 Pro",
+    "name": "vivo V30 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V40",
+    "name": "vivo V40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "V40 Pro",
+    "name": "vivo V40 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y11",
+    "name": "vivo Y11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y12",
+    "name": "vivo Y12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y15",
+    "name": "vivo Y15",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y17",
+    "name": "vivo Y17",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y19",
+    "name": "vivo Y19",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y20",
+    "name": "vivo Y20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y21",
+    "name": "vivo Y21",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y22",
+    "name": "vivo Y22",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y27",
+    "name": "vivo Y27",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y28",
+    "name": "vivo Y28",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y30",
+    "name": "vivo Y30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y31",
+    "name": "vivo Y31",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y33s",
+    "name": "vivo Y33s",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y35",
+    "name": "vivo Y35",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y36",
+    "name": "vivo Y36",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y50",
+    "name": "vivo Y50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y51",
+    "name": "vivo Y51",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y53",
+    "name": "vivo Y53",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y55",
+    "name": "vivo Y55",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y56",
+    "name": "vivo Y56",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y73",
+    "name": "vivo Y73",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y75",
+    "name": "vivo Y75",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y76",
+    "name": "vivo Y76",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y77",
+    "name": "vivo Y77",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y78",
+    "name": "vivo Y78",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y91",
+    "name": "vivo Y91",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y93",
+    "name": "vivo Y93",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y100",
+    "name": "vivo Y100",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "Y200",
+    "name": "vivo Y200",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "T1",
+    "name": "vivo T1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "T2",
+    "name": "vivo T2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "T2 Pro",
+    "name": "vivo T2 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "T3",
+    "name": "vivo T3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "vivo",
+    "model": "T3 Pro",
+    "name": "vivo T3 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 1",
+    "name": "Realme 1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 2",
+    "name": "Realme 2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 2 Pro",
+    "name": "Realme 2 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 3",
+    "name": "Realme 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 3 Pro",
+    "name": "Realme 3 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 5",
+    "name": "Realme 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 5 Pro",
+    "name": "Realme 5 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 5i",
+    "name": "Realme 5i",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 6",
+    "name": "Realme 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 6 Pro",
+    "name": "Realme 6 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 7",
+    "name": "Realme 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 7 Pro",
+    "name": "Realme 7 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 8",
+    "name": "Realme 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 8 Pro",
+    "name": "Realme 8 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 8i",
+    "name": "Realme 8i",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 9",
+    "name": "Realme 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 9 Pro",
+    "name": "Realme 9 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 9 Pro+",
+    "name": "Realme 9 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 9i",
+    "name": "Realme 9i",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 10",
+    "name": "Realme 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 10 Pro",
+    "name": "Realme 10 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 10 Pro+",
+    "name": "Realme 10 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 11",
+    "name": "Realme 11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 11 Pro",
+    "name": "Realme 11 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 11 Pro+",
+    "name": "Realme 11 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 12",
+    "name": "Realme 12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 12 Pro",
+    "name": "Realme 12 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 12 Pro+",
+    "name": "Realme 12 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 13",
+    "name": "Realme 13",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 13 Pro",
+    "name": "Realme 13 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme 13 Pro+",
+    "name": "Realme 13 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C11",
+    "name": "Realme C11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C12",
+    "name": "Realme C12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C15",
+    "name": "Realme C15",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C20",
+    "name": "Realme C20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C21",
+    "name": "Realme C21",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C25",
+    "name": "Realme C25",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C30",
+    "name": "Realme C30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C31",
+    "name": "Realme C31",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C33",
+    "name": "Realme C33",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C35",
+    "name": "Realme C35",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C51",
+    "name": "Realme C51",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C53",
+    "name": "Realme C53",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C55",
+    "name": "Realme C55",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C61",
+    "name": "Realme C61",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C63",
+    "name": "Realme C63",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme C65",
+    "name": "Realme C65",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme Narzo 20",
+    "name": "Realme Narzo 20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme Narzo 30",
+    "name": "Realme Narzo 30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme Narzo 50",
+    "name": "Realme Narzo 50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme Narzo 60",
+    "name": "Realme Narzo 60",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme GT",
+    "name": "Realme GT",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme GT 2",
+    "name": "Realme GT 2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme GT 2 Pro",
+    "name": "Realme GT 2 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme GT 3",
+    "name": "Realme GT 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme GT 5",
+    "name": "Realme GT 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme GT 6",
+    "name": "Realme GT 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme GT 6T",
+    "name": "Realme GT 6T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "realme",
+    "model": "Realme GT 7",
+    "name": "Realme GT 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P8",
+    "name": "Huawei P8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P9",
+    "name": "Huawei P9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P10",
+    "name": "Huawei P10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P10 Plus",
+    "name": "Huawei P10 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P20",
+    "name": "Huawei P20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P20 Pro",
+    "name": "Huawei P20 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P30",
+    "name": "Huawei P30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P30 Pro",
+    "name": "Huawei P30 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P40",
+    "name": "Huawei P40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P40 Pro",
+    "name": "Huawei P40 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P40 Pro+",
+    "name": "Huawei P40 Pro+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P50",
+    "name": "Huawei P50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P50 Pro",
+    "name": "Huawei P50 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P60",
+    "name": "Huawei P60",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "P60 Pro",
+    "name": "Huawei P60 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Pura 70",
+    "name": "Huawei Pura 70",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Pura 70 Pro",
+    "name": "Huawei Pura 70 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Pura 70 Ultra",
+    "name": "Huawei Pura 70 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 9",
+    "name": "Huawei Mate 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 10",
+    "name": "Huawei Mate 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 10 Pro",
+    "name": "Huawei Mate 10 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 20",
+    "name": "Huawei Mate 20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 20 Pro",
+    "name": "Huawei Mate 20 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 30",
+    "name": "Huawei Mate 30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 30 Pro",
+    "name": "Huawei Mate 30 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 40",
+    "name": "Huawei Mate 40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 40 Pro",
+    "name": "Huawei Mate 40 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 50",
+    "name": "Huawei Mate 50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 50 Pro",
+    "name": "Huawei Mate 50 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 60",
+    "name": "Huawei Mate 60",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 60 Pro",
+    "name": "Huawei Mate 60 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 70",
+    "name": "Huawei Mate 70",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Mate 70 Pro",
+    "name": "Huawei Mate 70 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 3",
+    "name": "Huawei Nova 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 3i",
+    "name": "Huawei Nova 3i",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 5T",
+    "name": "Huawei Nova 5T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 7",
+    "name": "Huawei Nova 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 7i",
+    "name": "Huawei Nova 7i",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 8",
+    "name": "Huawei Nova 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 8i",
+    "name": "Huawei Nova 8i",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 9",
+    "name": "Huawei Nova 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 9 SE",
+    "name": "Huawei Nova 9 SE",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 10",
+    "name": "Huawei Nova 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 10 Pro",
+    "name": "Huawei Nova 10 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 11",
+    "name": "Huawei Nova 11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 11 Pro",
+    "name": "Huawei Nova 11 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 12",
+    "name": "Huawei Nova 12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 12 Pro",
+    "name": "Huawei Nova 12 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 13",
+    "name": "Huawei Nova 13",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Huawei",
+    "model": "Nova 13 Pro",
+    "name": "Huawei Nova 13 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 8",
+    "name": "Honor 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 9",
+    "name": "Honor 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 10",
+    "name": "Honor 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 20",
+    "name": "Honor 20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 20 Pro",
+    "name": "Honor 20 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 30",
+    "name": "Honor 30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 30 Pro",
+    "name": "Honor 30 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 50",
+    "name": "Honor 50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 50 Lite",
+    "name": "Honor 50 Lite",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 60",
+    "name": "Honor 60",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 60 Pro",
+    "name": "Honor 60 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 70",
+    "name": "Honor 70",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 70 Lite",
+    "name": "Honor 70 Lite",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 80",
+    "name": "Honor 80",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 80 Pro",
+    "name": "Honor 80 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 90",
+    "name": "Honor 90",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 90 Lite",
+    "name": "Honor 90 Lite",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 100",
+    "name": "Honor 100",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 100 Pro",
+    "name": "Honor 100 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 200",
+    "name": "Honor 200",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 200 Pro",
+    "name": "Honor 200 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor 200 Lite",
+    "name": "Honor 200 Lite",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor Magic3",
+    "name": "Honor Magic3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor Magic4 Pro",
+    "name": "Honor Magic4 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor Magic5 Pro",
+    "name": "Honor Magic5 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor Magic6",
+    "name": "Honor Magic6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor Magic6 Pro",
+    "name": "Honor Magic6 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor Magic7 Pro",
+    "name": "Honor Magic7 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor Magic V2",
+    "name": "Honor Magic V2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor Magic V3",
+    "name": "Honor Magic V3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X5",
+    "name": "Honor X5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X6",
+    "name": "Honor X6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X7",
+    "name": "Honor X7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X8",
+    "name": "Honor X8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X9",
+    "name": "Honor X9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X9a",
+    "name": "Honor X9a",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X9b",
+    "name": "Honor X9b",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X9c",
+    "name": "Honor X9c",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X10",
+    "name": "Honor X10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X20",
+    "name": "Honor X20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X30",
+    "name": "Honor X30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X40",
+    "name": "Honor X40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X50",
+    "name": "Honor X50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "HONOR",
+    "model": "Honor X60",
+    "name": "Honor X60",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G",
+    "name": "Motorola Moto G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G2",
+    "name": "Motorola Moto G2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G3",
+    "name": "Motorola Moto G3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G4",
+    "name": "Motorola Moto G4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G5",
+    "name": "Motorola Moto G5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G5 Plus",
+    "name": "Motorola Moto G5 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G6",
+    "name": "Motorola Moto G6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G6 Plus",
+    "name": "Motorola Moto G6 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G7",
+    "name": "Motorola Moto G7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G7 Power",
+    "name": "Motorola Moto G7 Power",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G8",
+    "name": "Motorola Moto G8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G8 Power",
+    "name": "Motorola Moto G8 Power",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G9",
+    "name": "Motorola Moto G9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G9 Plus",
+    "name": "Motorola Moto G9 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G10",
+    "name": "Motorola Moto G10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G20",
+    "name": "Motorola Moto G20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G30",
+    "name": "Motorola Moto G30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G31",
+    "name": "Motorola Moto G31",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G32",
+    "name": "Motorola Moto G32",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G34",
+    "name": "Motorola Moto G34",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G40 Fusion",
+    "name": "Motorola Moto G40 Fusion",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G41",
+    "name": "Motorola Moto G41",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G42",
+    "name": "Motorola Moto G42",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G50",
+    "name": "Motorola Moto G50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G51",
+    "name": "Motorola Moto G51",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G52",
+    "name": "Motorola Moto G52",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G53",
+    "name": "Motorola Moto G53",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G54",
+    "name": "Motorola Moto G54",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G60",
+    "name": "Motorola Moto G60",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G62",
+    "name": "Motorola Moto G62",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G72",
+    "name": "Motorola Moto G72",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G73",
+    "name": "Motorola Moto G73",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G84",
+    "name": "Motorola Moto G84",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Moto G85",
+    "name": "Motorola Moto G85",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Edge 20",
+    "name": "Motorola Edge 20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Edge 20 Pro",
+    "name": "Motorola Edge 20 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Edge 30",
+    "name": "Motorola Edge 30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Edge 30 Pro",
+    "name": "Motorola Edge 30 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Edge 30 Fusion",
+    "name": "Motorola Edge 30 Fusion",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Edge 40",
+    "name": "Motorola Edge 40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Edge 40 Pro",
+    "name": "Motorola Edge 40 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Edge 50",
+    "name": "Motorola Edge 50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Edge 50 Pro",
+    "name": "Motorola Edge 50 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Edge 50 Ultra",
+    "name": "Motorola Edge 50 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Razr 40",
+    "name": "Motorola Razr 40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Razr 40 Ultra",
+    "name": "Motorola Razr 40 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Razr 50",
+    "name": "Motorola Razr 50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Motorola",
+    "model": "Razr 50 Ultra",
+    "name": "Motorola Razr 50 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 1",
+    "name": "Nokia 1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 1.3",
+    "name": "Nokia 1.3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 1.4",
+    "name": "Nokia 1.4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 2",
+    "name": "Nokia 2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 2.1",
+    "name": "Nokia 2.1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 2.2",
+    "name": "Nokia 2.2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 2.3",
+    "name": "Nokia 2.3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 2.4",
+    "name": "Nokia 2.4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 3",
+    "name": "Nokia 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 3.1",
+    "name": "Nokia 3.1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 3.2",
+    "name": "Nokia 3.2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 3.4",
+    "name": "Nokia 3.4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 4.2",
+    "name": "Nokia 4.2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 5",
+    "name": "Nokia 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 5.1",
+    "name": "Nokia 5.1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 5.3",
+    "name": "Nokia 5.3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 5.4",
+    "name": "Nokia 5.4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 6",
+    "name": "Nokia 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 6.1",
+    "name": "Nokia 6.1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 6.2",
+    "name": "Nokia 6.2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 7",
+    "name": "Nokia 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 7 Plus",
+    "name": "Nokia 7 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 7.1",
+    "name": "Nokia 7.1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 7.2",
+    "name": "Nokia 7.2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 8",
+    "name": "Nokia 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 8 Sirocco",
+    "name": "Nokia 8 Sirocco",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 8.1",
+    "name": "Nokia 8.1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia 9 PureView",
+    "name": "Nokia 9 PureView",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia C1",
+    "name": "Nokia C1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia C2",
+    "name": "Nokia C2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia C3",
+    "name": "Nokia C3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia C10",
+    "name": "Nokia C10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia C12",
+    "name": "Nokia C12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia C20",
+    "name": "Nokia C20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia C21",
+    "name": "Nokia C21",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia C22",
+    "name": "Nokia C22",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia C30",
+    "name": "Nokia C30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia C31",
+    "name": "Nokia C31",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia G10",
+    "name": "Nokia G10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia G11",
+    "name": "Nokia G11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia G20",
+    "name": "Nokia G20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia G21",
+    "name": "Nokia G21",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia G22",
+    "name": "Nokia G22",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia G42",
+    "name": "Nokia G42",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia G50",
+    "name": "Nokia G50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia G60",
+    "name": "Nokia G60",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia X10",
+    "name": "Nokia X10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia X20",
+    "name": "Nokia X20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia X30",
+    "name": "Nokia X30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia XR20",
+    "name": "Nokia XR20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Nokia",
+    "model": "Nokia XR21",
+    "name": "Nokia XR21",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus One",
+    "name": "OnePlus One",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 2",
+    "name": "OnePlus 2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 3",
+    "name": "OnePlus 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 3T",
+    "name": "OnePlus 3T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 5",
+    "name": "OnePlus 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 5T",
+    "name": "OnePlus 5T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 6",
+    "name": "OnePlus 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 6T",
+    "name": "OnePlus 6T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 7",
+    "name": "OnePlus 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 7 Pro",
+    "name": "OnePlus 7 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 7T",
+    "name": "OnePlus 7T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 7T Pro",
+    "name": "OnePlus 7T Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 8",
+    "name": "OnePlus 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 8 Pro",
+    "name": "OnePlus 8 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 8T",
+    "name": "OnePlus 8T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 9",
+    "name": "OnePlus 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 9 Pro",
+    "name": "OnePlus 9 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 9R",
+    "name": "OnePlus 9R",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 9RT",
+    "name": "OnePlus 9RT",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 10 Pro",
+    "name": "OnePlus 10 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 10T",
+    "name": "OnePlus 10T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 11",
+    "name": "OnePlus 11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 11R",
+    "name": "OnePlus 11R",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 12",
+    "name": "OnePlus 12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 12R",
+    "name": "OnePlus 12R",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 13",
+    "name": "OnePlus 13",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus 13R",
+    "name": "OnePlus 13R",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord",
+    "name": "OnePlus Nord",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord 2",
+    "name": "OnePlus Nord 2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord 2T",
+    "name": "OnePlus Nord 2T",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord 3",
+    "name": "OnePlus Nord 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord 4",
+    "name": "OnePlus Nord 4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord CE",
+    "name": "OnePlus Nord CE",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord CE 2",
+    "name": "OnePlus Nord CE 2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord CE 3",
+    "name": "OnePlus Nord CE 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord CE 4",
+    "name": "OnePlus Nord CE 4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord N10",
+    "name": "OnePlus Nord N10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord N100",
+    "name": "OnePlus Nord N100",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord N20",
+    "name": "OnePlus Nord N20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "OnePlus",
+    "model": "OnePlus Nord N30",
+    "name": "OnePlus Nord N30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 5",
+    "name": "iPhone 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 5c",
+    "name": "iPhone 5c",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 5s",
+    "name": "iPhone 5s",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 6",
+    "name": "iPhone 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 6 Plus",
+    "name": "iPhone 6 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 6s",
+    "name": "iPhone 6s",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 6s Plus",
+    "name": "iPhone 6s Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone SE (1st generation)",
+    "name": "iPhone SE (1st generation)",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 7",
+    "name": "iPhone 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 7 Plus",
+    "name": "iPhone 7 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 8",
+    "name": "iPhone 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 8 Plus",
+    "name": "iPhone 8 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone X",
+    "name": "iPhone X",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone XR",
+    "name": "iPhone XR",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone XS",
+    "name": "iPhone XS",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone XS Max",
+    "name": "iPhone XS Max",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 11",
+    "name": "iPhone 11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 11 Pro",
+    "name": "iPhone 11 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 11 Pro Max",
+    "name": "iPhone 11 Pro Max",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone SE (2nd generation)",
+    "name": "iPhone SE (2nd generation)",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 12 mini",
+    "name": "iPhone 12 mini",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 12",
+    "name": "iPhone 12",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 12 Pro",
+    "name": "iPhone 12 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 12 Pro Max",
+    "name": "iPhone 12 Pro Max",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 13 mini",
+    "name": "iPhone 13 mini",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 13",
+    "name": "iPhone 13",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 13 Pro",
+    "name": "iPhone 13 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 13 Pro Max",
+    "name": "iPhone 13 Pro Max",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone SE (3rd generation)",
+    "name": "iPhone SE (3rd generation)",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 14",
+    "name": "iPhone 14",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 14 Plus",
+    "name": "iPhone 14 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 14 Pro",
+    "name": "iPhone 14 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 14 Pro Max",
+    "name": "iPhone 14 Pro Max",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 15",
+    "name": "iPhone 15",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 15 Plus",
+    "name": "iPhone 15 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 15 Pro",
+    "name": "iPhone 15 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 15 Pro Max",
+    "name": "iPhone 15 Pro Max",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 16",
+    "name": "iPhone 16",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 16 Plus",
+    "name": "iPhone 16 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 16 Pro",
+    "name": "iPhone 16 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 16 Pro Max",
+    "name": "iPhone 16 Pro Max",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 16e",
+    "name": "iPhone 16e",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 17",
+    "name": "iPhone 17",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 17 Pro",
+    "name": "iPhone 17 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Apple",
+    "model": "iPhone 17 Pro Max",
+    "name": "iPhone 17 Pro Max",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel",
+    "name": "Google Pixel",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel XL",
+    "name": "Google Pixel XL",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 2",
+    "name": "Google Pixel 2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 2 XL",
+    "name": "Google Pixel 2 XL",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 3",
+    "name": "Google Pixel 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 3 XL",
+    "name": "Google Pixel 3 XL",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 3a",
+    "name": "Google Pixel 3a",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 3a XL",
+    "name": "Google Pixel 3a XL",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 4",
+    "name": "Google Pixel 4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 4 XL",
+    "name": "Google Pixel 4 XL",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 4a",
+    "name": "Google Pixel 4a",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 4a 5G",
+    "name": "Google Pixel 4a 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 5",
+    "name": "Google Pixel 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 5a",
+    "name": "Google Pixel 5a",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 6",
+    "name": "Google Pixel 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 6 Pro",
+    "name": "Google Pixel 6 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 6a",
+    "name": "Google Pixel 6a",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 7",
+    "name": "Google Pixel 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 7 Pro",
+    "name": "Google Pixel 7 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 7a",
+    "name": "Google Pixel 7a",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 8",
+    "name": "Google Pixel 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 8 Pro",
+    "name": "Google Pixel 8 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 8a",
+    "name": "Google Pixel 8a",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 9",
+    "name": "Google Pixel 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 9 Pro",
+    "name": "Google Pixel 9 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 9 Pro XL",
+    "name": "Google Pixel 9 Pro XL",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 9 Pro Fold",
+    "name": "Google Pixel 9 Pro Fold",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 9a",
+    "name": "Google Pixel 9a",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 10",
+    "name": "Google Pixel 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 10 Pro",
+    "name": "Google Pixel 10 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel 10 Pro XL",
+    "name": "Google Pixel 10 Pro XL",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Google",
+    "model": "Pixel Fold",
+    "name": "Google Pixel Fold",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia X",
+    "name": "Sony Xperia X",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia X Compact",
+    "name": "Sony Xperia X Compact",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia X Performance",
+    "name": "Sony Xperia X Performance",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia XZ",
+    "name": "Sony Xperia XZ",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia XZ Premium",
+    "name": "Sony Xperia XZ Premium",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia XZ1",
+    "name": "Sony Xperia XZ1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia XZ2",
+    "name": "Sony Xperia XZ2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia XZ3",
+    "name": "Sony Xperia XZ3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 1",
+    "name": "Sony Xperia 1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 1 II",
+    "name": "Sony Xperia 1 II",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 1 III",
+    "name": "Sony Xperia 1 III",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 1 IV",
+    "name": "Sony Xperia 1 IV",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 1 V",
+    "name": "Sony Xperia 1 V",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 1 VI",
+    "name": "Sony Xperia 1 VI",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 5",
+    "name": "Sony Xperia 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 5 II",
+    "name": "Sony Xperia 5 II",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 5 III",
+    "name": "Sony Xperia 5 III",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 5 IV",
+    "name": "Sony Xperia 5 IV",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 5 V",
+    "name": "Sony Xperia 5 V",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 10",
+    "name": "Sony Xperia 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 10 II",
+    "name": "Sony Xperia 10 II",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 10 III",
+    "name": "Sony Xperia 10 III",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 10 IV",
+    "name": "Sony Xperia 10 IV",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 10 V",
+    "name": "Sony Xperia 10 V",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia 10 VI",
+    "name": "Sony Xperia 10 VI",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia L1",
+    "name": "Sony Xperia L1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia L2",
+    "name": "Sony Xperia L2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Sony",
+    "model": "Xperia L3",
+    "name": "Sony Xperia L3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 3",
+    "name": "ASUS Zenfone 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 4",
+    "name": "ASUS Zenfone 4",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 5",
+    "name": "ASUS Zenfone 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 5Z",
+    "name": "ASUS Zenfone 5Z",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 6",
+    "name": "ASUS Zenfone 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 7",
+    "name": "ASUS Zenfone 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 7 Pro",
+    "name": "ASUS Zenfone 7 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 8",
+    "name": "ASUS Zenfone 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 8 Flip",
+    "name": "ASUS Zenfone 8 Flip",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 9",
+    "name": "ASUS Zenfone 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 10",
+    "name": "ASUS Zenfone 10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "Zenfone 11 Ultra",
+    "name": "ASUS Zenfone 11 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone",
+    "name": "ASUS ROG Phone",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone II",
+    "name": "ASUS ROG Phone II",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone 3",
+    "name": "ASUS ROG Phone 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone 5",
+    "name": "ASUS ROG Phone 5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone 5s",
+    "name": "ASUS ROG Phone 5s",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone 6",
+    "name": "ASUS ROG Phone 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone 6D",
+    "name": "ASUS ROG Phone 6D",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone 7",
+    "name": "ASUS ROG Phone 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone 8",
+    "name": "ASUS ROG Phone 8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone 8 Pro",
+    "name": "ASUS ROG Phone 8 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone 9",
+    "name": "ASUS ROG Phone 9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ASUS",
+    "model": "ROG Phone 9 Pro",
+    "name": "ASUS ROG Phone 9 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A14",
+    "name": "itel A14",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A16",
+    "name": "itel A16",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A17",
+    "name": "itel A17",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A18",
+    "name": "itel A18",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A23",
+    "name": "itel A23",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A25",
+    "name": "itel A25",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A26",
+    "name": "itel A26",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A27",
+    "name": "itel A27",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A36",
+    "name": "itel A36",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A44",
+    "name": "itel A44",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A46",
+    "name": "itel A46",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A47",
+    "name": "itel A47",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A48",
+    "name": "itel A48",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A49",
+    "name": "itel A49",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A50",
+    "name": "itel A50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A56",
+    "name": "itel A56",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A58",
+    "name": "itel A58",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A60",
+    "name": "itel A60",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A60s",
+    "name": "itel A60s",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "A70",
+    "name": "itel A70",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "P15",
+    "name": "itel P15",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "P17",
+    "name": "itel P17",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "P32",
+    "name": "itel P32",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "P36",
+    "name": "itel P36",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "P37",
+    "name": "itel P37",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "P38",
+    "name": "itel P38",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "P40",
+    "name": "itel P40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "P40+",
+    "name": "itel P40+",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "P55",
+    "name": "itel P55",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "P55 5G",
+    "name": "itel P55 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "S16",
+    "name": "itel S16",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "S17",
+    "name": "itel S17",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "S18",
+    "name": "itel S18",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "S23",
+    "name": "itel S23",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "S24",
+    "name": "itel S24",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "Vision 1",
+    "name": "itel Vision 1",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "Vision 2",
+    "name": "itel Vision 2",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "Vision 3",
+    "name": "itel Vision 3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "itel",
+    "model": "Vision 5 Plus",
+    "name": "itel Vision 5 Plus",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Axon 7",
+    "name": "ZTE Axon 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Axon 9 Pro",
+    "name": "ZTE Axon 9 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Axon 10 Pro",
+    "name": "ZTE Axon 10 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Axon 11",
+    "name": "ZTE Axon 11",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Axon 20",
+    "name": "ZTE Axon 20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Axon 30",
+    "name": "ZTE Axon 30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Axon 40 Ultra",
+    "name": "ZTE Axon 40 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Axon 50 Ultra",
+    "name": "ZTE Axon 50 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Axon 60 Ultra",
+    "name": "ZTE Axon 60 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade A3",
+    "name": "ZTE Blade A3",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade A5",
+    "name": "ZTE Blade A5",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade A7",
+    "name": "ZTE Blade A7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade A31",
+    "name": "ZTE Blade A31",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade A51",
+    "name": "ZTE Blade A51",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade A71",
+    "name": "ZTE Blade A71",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade A72",
+    "name": "ZTE Blade A72",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade A73",
+    "name": "ZTE Blade A73",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade V7",
+    "name": "ZTE Blade V7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade V8",
+    "name": "ZTE Blade V8",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade V9",
+    "name": "ZTE Blade V9",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade V10",
+    "name": "ZTE Blade V10",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade V30",
+    "name": "ZTE Blade V30",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Blade V40",
+    "name": "ZTE Blade V40",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Nubia Z17",
+    "name": "ZTE Nubia Z17",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Nubia Z18",
+    "name": "ZTE Nubia Z18",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Nubia Z20",
+    "name": "ZTE Nubia Z20",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Nubia Z30 Pro",
+    "name": "ZTE Nubia Z30 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Nubia Z40 Pro",
+    "name": "ZTE Nubia Z40 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Nubia Z50",
+    "name": "ZTE Nubia Z50",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Nubia Z60 Ultra",
+    "name": "ZTE Nubia Z60 Ultra",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Red Magic 5G",
+    "name": "ZTE Red Magic 5G",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Red Magic 6",
+    "name": "ZTE Red Magic 6",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Red Magic 7",
+    "name": "ZTE Red Magic 7",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Red Magic 8 Pro",
+    "name": "ZTE Red Magic 8 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Red Magic 9 Pro",
+    "name": "ZTE Red Magic 9 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "ZTE",
+    "model": "Red Magic 10 Pro",
+    "name": "ZTE Red Magic 10 Pro",
+    "specsAvailable": false
+  },
+  {
+    "brand": "Redmi",
+    "model": "Note 15 4G",
+    "name": "Xiaomi Redmi Note 15 4G",
+    "specsAvailable": true
+  }
+]
