@@ -124,6 +124,25 @@ app.post("/api/sensitivity/generate", premiumRoute(async b => {
 }));
 
 app.post("/api/sensitivity/drill", premiumRoute(b => sensitivity.drill(b.input)));
+
+app.post("/api/sensitivity/scores", premiumRoute(b => {
+  const tests = b.input && b.input.tests;
+
+  if (!Array.isArray(tests)) {
+    const error = new Error("Training Ground test results are required.");
+    error.status = 400;
+    throw error;
+  }
+
+  if (tests.length > 100) {
+    const error = new Error("Maximum of 100 test results allowed.");
+    error.status = 400;
+    throw error;
+  }
+
+  return sensitivity.performanceScores(tests);
+}));
+
 app.post("/api/sensitivity/calibrate", premiumRoute(async (b, keyRow) => {
   const result = sensitivity.calibrate(b.input);
   // Record the FIRST test of a freshly generated profile (before any calibration change) so real starting accuracy can be measured.

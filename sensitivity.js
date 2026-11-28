@@ -78,6 +78,11 @@ function normaliseInput(raw) {
     completeness: checks.filter(Boolean).length / checks.length,
     type, isMouse, style, skill, grip, maxSlider,
     model: String(raw.model || "").slice(0, 60),
+    chipset: String(raw.chipset || "").slice(0, 80),
+    gpu: String(raw.gpu || "").slice(0, 80),
+    androidVersion: String(raw.androidVersion || "").slice(0, 40),
+    gameVersion: String(raw.gameVersion || "").slice(0, 40),
+    dpi: raw.dpi === undefined || raw.dpi === null || raw.dpi === "" ? null : num(raw.dpi, "DPI", 80, 1000),
     fps: num(raw.inGameFps, "In-game FPS", 20, 144, 60),
     ram: num(raw.ramGb, "RAM", 1, 64, 4)
   };
@@ -114,6 +119,58 @@ function wilsonLower(hits, n, z = 1.645) {
   return (p + z2 / (2 * n) - z * Math.sqrt((p * (1 - p)) / n + z2 / (4 * n * n))) / (1 + z2 / n);
 }
 const round1 = n => Math.round(n * 10) / 10;
+
+/**
+ * Performance scores are based on actual player test results.
+ * They are not predictions from phone specifications.
+ */
+
+function performanceScores(tests = []) {
+  if (!Array.isArray(tests)) {
+    throw bad("Test history must be a list.");
+  }
+
+  const valid = tests.filter(t => {
+    const shots = Number(t.shots);
+    const hits = Number(t.headshots);
+
+    return Number.isInteger(shots) &&
+      Number.isInteger(hits) &&
+      shots >= 10 &&
+      shots <= 500 &&
+      hits >= 0 &&
+      hits <= shots &&
+      ["good", "over", "under", "shaky"].includes(t.pattern);
+  });
+
+  if (!valid.length) {
+    return {
+      headshot: null,
+      aimStability: null,
+      tests: 0,
+      message: "Complete a valid Training Ground test first."
+    };
+  }
+
+  const shots = valid.reduce((sum, t) => sum + Number(t.shots), 0);
+  const hits = valid.reduce((sum, t) => sum + Number(t.headshots), 0);
+
+  const headshot = round1((hits / shots) * 10);
+
+  const goodTests = valid.filter(t => t.pattern === "good").length;
+  const aimStability = round1((goodTests / valid.length) * 10);
+
+  return {
+    headshot,
+    aimStability,
+    tests: valid.length,
+    shots,
+    headshots: hits,
+    target: 9,
+    message: "Headshot score uses recorded results. Aim control score uses your selected aim patterns and is self-reported."
+  };
+}
+
 
 /**
  * Reliability score /10 — how much real evidence backs a profile. NOT a hit-rate prediction.
@@ -288,7 +345,12 @@ function generate(raw, community) {
       ppi: d.isMouse ? null : Math.round(d.ppi),
       fps: d.fps,
       refresh: d.refresh,
-      max: d.maxSlider
+      max: d.maxSlider,
+      chipset: d.chipset || null,
+      gpu: d.gpu || null,
+      androidVersion: d.androidVersion || null,
+      gameVersion: d.gameVersion || null,
+      dpi: d.dpi
     }
   };
 }
@@ -364,4 +426,17 @@ function summariseFirstTests(rows) {
     community: by(r => r.source === "community") };
 }
 
-module.exports = { summariseFirstTests, generate, calibrate, drill, reliability, wilsonLower, plausible, profileKey, summariseCommunity, SCOPES, TARGET_ACCURACY };
+module.exports = {
+  summariseFirstTests,
+  generate,
+  calibrate,
+  drill,
+  reliability,
+  performanceScores,
+  wilsonLower,
+  plausible,
+  profileKey,
+  summariseCommunity,
+  SCOPES,
+  TARGET_ACCURACY
+};

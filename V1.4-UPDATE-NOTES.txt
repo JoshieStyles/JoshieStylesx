@@ -1,0 +1,35 @@
+NivØx Sensi v1.4 update notes
+
+Included in this update:
+- Added a saved Xiaomi Redmi Note 15 4G device preset.
+- Preset includes 8 GB RAM variant, 6.77-inch display, 1080 x 2392 resolution,
+  up to 120 Hz refresh rate, 240 Hz touch sampling, Helio G100-Ultra chipset,
+  Mali-G57 MC2 GPU, and Android 15 / HyperOS 2 reference.
+- Added editable chipset, GPU, Android version, game version, and optional DPI fields.
+- Added optional browser model hint detection where the browser exposes it.
+- Kept manual entry available for unlisted phones and regional variants.
+- Hardware labels are recorded as context, not treated as proof of aim performance.
+- Existing activation keys, admin controls, PostgreSQL persistence, premium routes,
+  Training Ground calibration, scoring, and community-profile logic are retained.
+
+Important:
+- Browser APIs generally cannot identify every exact Android phone or reliably read
+  RAM, chipset, GPU, or touch sampling rate. Confirm the values shown for your variant.
+- Sensitivity values are starting estimates. Only your own Training Ground tests can
+  measure your results. No headshot percentage is guaranteed.
+
+
+DEVICE CATALOGUE EXPANSION
+- Added a searchable catalogue of 937 phone models across 20 brands:
+  Samsung, Xiaomi, Redmi, POCO, Tecno, Infinix, OPPO, vivo, realme,
+  Huawei, HONOR, Motorola, Nokia, OnePlus, Apple, Google, Sony, ASUS,
+  itel and ZTE.
+- The model picker groups results by brand and filters by brand or model name.
+- The catalogue intentionally does not guess chipset, GPU, RAM, resolution,
+  Android version, refresh rate or touch sampling for entries without verified
+  variant-specific specifications. Select a model, then confirm/enter the
+  hardware details for the exact regional and memory variant.
+- The Redmi Note 15 4G remains the only built-in full hardware preset in this
+  package; other catalogue entries are model-name records, not complete specs.
+- Added automated tests for catalogue size, brand coverage, entry structure
+  and the Redmi Note 15 4G preset.
