@@ -72,12 +72,12 @@ $("toolContent").innerHTML=html;if(which==="sens")initSens()}
 const SENS_SCOPES=["General","Red Dot","2× Scope","4× Scope","AWM / Sniper","Free Look"];
 let sensState={sliders:null,lastDelta:0};
 function sensForm(){
-return `<p>Enter your device details (or tap auto-detect). Free Fire's sliders run <b>0–200</b> (choose 100 below if your version stops there). The profile is computed on the server from your screen density, refresh and touch rates, FPS, finger layout and play style, then tuned from your real Training Ground hit rate toward <b>90% headshots</b>. Hardware names are recorded for context; the browser cannot read every phone specification, and chipset labels alone do not predict your aim.</p>
+return `<p>Enter your device details (or tap auto-detect). Free Fire's sliders run <b>0–200</b> (choose 100 below if your version stops there). The profile is computed on the server from your screen density, refresh and touch rates, FPS, finger layout and play style, then tuned from your real Training Ground hit rate toward a measured <b>98% headshot target</b> (requires at least 50 test shots). Hardware names are recorded for context; the browser cannot read every phone specification, and chipset labels alone do not predict your aim.</p>
 <div class="row" style="margin-bottom:10px"><button class="secondary" onclick="autoDetect()">Auto-detect this device</button><span id="detectMsg" class="muted"></span></div>
 <div class="form-grid">
 <div><label>Input device</label><select id="deviceType" onchange="syncDeviceFields()"><option value="android">Android phone</option><option value="ios">iPhone</option><option value="tablet">Tablet / iPad</option><option value="emulator">PC emulator (mouse)</option></select></div>
 <div><label>Phone model</label><input id="phoneModel" placeholder="e.g. Redmi Note 15 4G"></div>
-<div><label>Search device catalogue (937 models)</label><input id="deviceSearch" type="search" placeholder="Search brand or model, e.g. Tecno Spark 20" oninput="filterDeviceCatalog()"><select id="devicePreset" onchange="applyDevicePreset()"><option value="">Choose a device model…</option><option value="redmi-note-15-4g">Xiaomi Redmi Note 15 4G (specification preset)</option></select><small class="muted">Catalogue covers 20 brands. Most entries identify the model only; confirm your exact regional/RAM variant and enter its hardware details below.</small><small class="muted" id="deviceCount">Loading device catalogue…</small></div>
+<div><label>Search device catalogue</label><input id="deviceSearch" type="search" placeholder="Search brand or model, e.g. Tecno Spark 20" oninput="filterDeviceCatalog()"><select id="devicePreset" onchange="applyDevicePreset()"><option value="">Choose a device model…</option><option value="redmi-note-15-4g">Xiaomi Redmi Note 15 4G (specification preset)</option></select><small class="muted">Catalogue covers 20 brands. Most entries identify the model only; confirm your exact regional/RAM variant and enter its hardware details below.</small><small class="muted" id="deviceCount">Loading device catalogue…</small></div>
 <div><label>Chipset / processor (optional)</label><input id="chipset" placeholder="e.g. MediaTek Helio G100-Ultra"></div>
 <div><label>GPU (optional)</label><input id="gpu" placeholder="e.g. Mali-G57 MC2"></div>
 <div><label>Android version (optional)</label><input id="androidVersion" placeholder="e.g. Android 15"></div>
@@ -88,10 +88,10 @@ return `<p>Enter your device details (or tap auto-detect). Free Fire's sliders r
 <div class="touchOnly"><label>Resolution height (px)</label><input id="resH" type="number" min="300" max="6000" placeholder="e.g. 2400"></div>
 <div class="touchOnly"><label>Touch sampling rate</label><select id="touchHz"><option value="">Not sure (estimate)</option><option>60</option><option>120</option><option>180</option><option>240</option><option>360</option><option>480</option><option>720</option><option>1000</option></select></div>
 <div class="mouseOnly hidden"><label>Mouse DPI</label><input id="mouseDpi" type="number" min="100" max="32000" value="800"></div>
-<div><label>Display refresh rate</label><select id="refresh"><option>60</option><option>90</option><option>120</option><option>144</option><option>165</option><option>240</option></select></div>
+<div><label>Display refresh rate</label><select id="refresh"><option value="">Not detected (choose manually)</option><option>60</option><option>90</option><option>120</option><option>144</option><option>165</option><option>240</option></select></div>
 <div><label>In-game FPS setting</label><select id="inFps"><option>30</option><option selected>60</option><option>90</option><option>120</option></select></div>
 <div><label>In-game slider maximum</label><select id="maxSlider"><option value="200" selected>200</option><option value="100">100</option></select></div>
-<div><label>RAM</label><select id="ramLevel"><option value="2">2 GB</option><option value="3">3 GB</option><option value="4" selected>4 GB</option><option value="6">6 GB</option><option value="8">8 GB</option><option value="12">12 GB or more</option></select></div>
+<div><label>RAM</label><select id="ramLevel"><option value="">Not detected (choose manually)</option><option value="2">2 GB</option><option value="3">3 GB</option><option value="4" selected>4 GB</option><option value="6">6 GB</option><option value="8">8 GB</option><option value="12">12 GB or more</option></select></div>
 <div class="touchOnly"><label>Finger layout</label><select id="grip"><option value="2">2 fingers</option><option value="3" selected>3 fingers</option><option value="4">4 fingers</option><option value="5">5+ fingers</option></select></div>
 <div><label>Play style</label><select id="style"><option value="drag">Drag headshots</option><option value="onetap">One-tap</option><option value="balanced" selected>Balanced</option><option value="precise">Precise / control</option></select></div>
 <div><label>Skill level</label><select id="skill"><option value="beginner">Beginner</option><option value="intermediate" selected>Intermediate</option><option value="advanced">Advanced</option></select></div>
@@ -159,24 +159,71 @@ function applyDevicePreset(){
 }
 function syncDeviceFields(){const m=$("deviceType").value==="emulator";document.querySelectorAll(".touchOnly").forEach(e=>e.classList.toggle("hidden",m));document.querySelectorAll(".mouseOnly").forEach(e=>e.classList.toggle("hidden",!m));}
 function initSens(){syncDeviceFields();loadDeviceCatalog()}
-function measureRefresh(){return new Promise(res=>{const t=[];let last=0;const f=now=>{if(last)t.push(now-last);last=now;if(t.length<45)requestAnimationFrame(f);else{t.sort((a,b)=>a-b);res(1000/t[Math.floor(t.length/2)])}};requestAnimationFrame(f)})}
+function measureRefresh(){
+  // This measures the browser's animation cadence, not the panel's guaranteed hardware refresh rate.
+  return new Promise(resolve=>{const samples=[];let last=0;const frame=now=>{if(last){const delta=now-last;if(delta>=5&&delta<=50)samples.push(delta)}last=now;if(samples.length<90)requestAnimationFrame(frame);else{samples.sort((a,b)=>a-b);const median=samples[Math.floor(samples.length/2)]||16.67;resolve({hz:1000/median,spread:samples.length?(samples[Math.floor(samples.length*.9)]-samples[Math.floor(samples.length*.1)]):0})}};requestAnimationFrame(frame)})
+}
+function normalizeDeviceText(value){return String(value||"").toLowerCase().replace(/\([^)]*\)/g," ").replace(/[^a-z0-9]+/g," ").trim().replace(/\s+/g," ")}
+function findExactCatalogDevice(model){
+  const target=normalizeDeviceText(model);if(!target||!DEVICE_CATALOG.length)return null;
+  const matches=DEVICE_CATALOG.filter(d=>[d.name,d.model].some(v=>normalizeDeviceText(v)===target));
+  return matches.length===1?matches[0]:null;
+}
+function applyDetectedCatalogMatch(match){
+  if(!match)return false;
+  const preset=$("devicePreset");
+  if(normalizeDeviceText(match.name)==="xiaomi redmi note 15 4g"&&DEVICE_PRESETS["redmi-note-15-4g"]){preset.value="redmi-note-15-4g";applyDevicePreset();return true}
+  const option=[...preset.options].find(o=>o.dataset.model&&normalizeDeviceText(o.dataset.model)===normalizeDeviceText(match.name));
+  if(option){preset.value=option.value;applyDevicePreset();return true}
+  return false;
+}
 async function autoDetect(){
-  $("detectMsg").textContent="Detecting…";
-  const ua=navigator.userAgent;
-  let reportedModel="";
-  try{if(navigator.userAgentData?.getHighEntropyValues){const hints=await navigator.userAgentData.getHighEntropyValues(["model","platformVersion"]);reportedModel=hints.model||"";if(hints.platformVersion)$("androidVersion").value="Android "+hints.platformVersion;}}catch(e){}
-  const isIpad=/iPad/.test(ua)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+  $("detectMsg").textContent="Detecting device and browser-reported specifications…";
+  if(!deviceCatalogReady)await loadDeviceCatalog();
+  const ua=navigator.userAgent||"",platform=navigator.userAgentData?.platform||navigator.platform||"";
+  let reportedModel="",platformVersion="";
+  try{if(navigator.userAgentData?.getHighEntropyValues){const hints=await navigator.userAgentData.getHighEntropyValues(["model","platformVersion"]);reportedModel=(hints.model||"").trim();platformVersion=(hints.platformVersion||"").trim()}}catch(e){}
+  // Some Android browsers expose the marketing model in the legacy UA string.
+  if(!reportedModel&&/Android/i.test(ua)){
+    const match=ua.match(/Android\s[\d.]+;\s*([^;)]+?)(?:\s+Build\/[\w.]+)?(?:[;)])/i);
+    if(match)reportedModel=match[1].replace(/\s+wv$/i,"").trim();
+  }
+  const isIpad=/iPad/i.test(ua)||(/MacIntel/i.test(platform)&&navigator.maxTouchPoints>1);
   let type="emulator";
-  if(isIpad)type="tablet";else if(/iPhone/.test(ua))type="ios";else if(/Android/.test(ua))type=/Mobile/.test(ua)?"android":"tablet";
+  if(isIpad)type="tablet";
+  else if(/iPhone|iPod/i.test(ua))type="ios";
+  else if(/Android/i.test(ua)||/Android/i.test(platform))type=/Mobile/i.test(ua)?"android":"tablet";
+  else if(/iOS/i.test(platform))type="ios";
   $("deviceType").value=type;syncDeviceFields();
-  if(reportedModel)$("phoneModel").value=reportedModel;
-  const dpr=window.devicePixelRatio||1,w=Math.round(Math.min(screen.width,screen.height)*dpr),h=Math.round(Math.max(screen.width,screen.height)*dpr);
-  if(type!=="emulator"){$("resW").value=w;$("resH").value=h}
-  const hz=await measureRefresh(),opts=[60,90,120,144,165,240];
-  const snapped=opts.reduce((a,b)=>Math.abs(b-hz)<Math.abs(a-hz)?b:a);
-  $("refresh").value=String(snapped);
-  if(navigator.deviceMemory){const o=[2,3,4,6,8,12];$("ramLevel").value=String(o.reduce((a,b)=>Math.abs(b-navigator.deviceMemory)<Math.abs(a-navigator.deviceMemory)?b:a))}
-  $("detectMsg").textContent=`Detected ${type}, ${w}×${h}, ~${snapped} Hz${reportedModel?" • model: "+reportedModel:""}. Browsers may hide exact model, RAM and touch rate; confirm these fields or load a preset.`;
+  if(platformVersion&&type!=="ios")$("androidVersion").value="Android "+platformVersion;
+  else if(!$("androidVersion").value){const version=ua.match(/Android\s([\d.]+)/i);if(version)$("androidVersion").value="Android "+version[1]}
+
+  const dpr=window.devicePixelRatio||1,cssW=Number(screen.width)||window.innerWidth||0,cssH=Number(screen.height)||window.innerHeight||0;
+  const w=Math.round(Math.min(cssW,cssH)*dpr),h=Math.round(Math.max(cssW,cssH)*dpr);
+  if(type!=="emulator"&&w>0&&h>0){$("resW").value=w;$("resH").value=h}
+
+  let matched=null;
+  if(reportedModel){matched=findExactCatalogDevice(reportedModel);$("phoneModel").value=matched?matched.name:reportedModel;}
+  else if(type==="ios")$("phoneModel").value="Apple iPhone (exact model hidden by browser)";
+  else if(type==="tablet")$("phoneModel").value="Tablet (exact model not exposed)";
+  else if(type==="android")$("phoneModel").value="Android device (model not exposed)";
+  if(matched)applyDetectedCatalogMatch(matched);
+
+  const refresh=await measureRefresh(),opts=[60,90,120,144,165,240];
+  const nearest=opts.reduce((a,b)=>Math.abs(b-refresh.hz)<Math.abs(a-refresh.hz)?b:a);
+  // Only auto-fill when browser cadence is stable and reasonably close to a supported rate.
+  const refreshConfidence=refresh.spread<5&&Math.abs(nearest-refresh.hz)<=Math.max(7,nearest*.09);
+  $("refresh").value=refreshConfidence?String(nearest):"";
+  let ramNote="RAM not exposed; choose manually";
+  if(Number.isFinite(navigator.deviceMemory)&&navigator.deviceMemory>0){
+    const memory=navigator.deviceMemory,choices=[2,3,4,6,8,12];
+    $("ramLevel").value=String(choices.reduce((a,b)=>Math.abs(b-memory)<Math.abs(a-memory)?b:a));
+    ramNote="browser memory estimate ≈"+memory+" GB";
+  }else{$("ramLevel").value="";}
+  const modelNote=reportedModel?(matched?"catalogue match: "+matched.name:"browser model code: "+reportedModel):"exact model hidden by browser";
+  const refreshNote=refreshConfidence?"browser cadence ≈"+nearest+" Hz":"refresh rate not confidently measurable";
+  const confidence=matched?"Model match: exact catalogue name":"Model match: unavailable or unverified";
+  $("detectMsg").textContent=`Detected ${type} • ${confidence} • ${modelNote} • ${w}×${h} px at DPR ${dpr} • ${refreshNote} • ${ramNote}. Touch sampling rate, physical screen size, chipset and exact RAM cannot normally be read by a website. Check these manually; auto-detection will not invent them.`;
 }
 function readSensForm(){
   const v=id=>$(id).value,n=id=>v(id)===""?undefined:Number(v(id));
@@ -196,7 +243,7 @@ async function makeSens(){
 function sensTiles(){return sensState.sliders.map((v,i)=>`<div class="tile"><strong>${SENS_SCOPES[i]}</strong><span class="sens-val" style="font-size:28px;color:#58a6ff;font-weight:700">${v}</span><div class="muted"> / ${sensState.max}</div></div>`).join("")}
 function readLog(){try{return JSON.parse(localStorage.getItem("nivox_hs_log")||"[]")}catch(e){return[]}}
 function writeLog(a){try{localStorage.setItem("nivox_hs_log",JSON.stringify(a.slice(-8)))}catch(e){}}
-function renderLog(){const l=readLog();$("hsLog").innerHTML=l.length?l.slice().reverse().map(x=>`<div class="logrow"><span>${escapeHtml(x.scope)}</span><div class="bar"><i style="width:${Math.round(x.acc*100)}%;background:${x.acc>=.9?"#3ecf8e":"#278bff"}"></i><b style="left:90%"></b></div><span>${Math.round(x.acc*100)}%</span></div>`).join(""):'<span class="muted">No tests logged yet.</span>'}
+function renderLog(){const l=readLog();$("hsLog").innerHTML=l.length?l.slice().reverse().map(x=>`<div class="logrow"><span>${escapeHtml(x.scope)}</span><div class="bar"><i style="width:${Math.round(x.acc*100)}%;background:${x.acc>=.98?"#3ecf8e":"#278bff"}"></i><b style="left:98%"></b></div><span>${Math.round(x.acc*100)}%</span></div>`).join(""):'<span class="muted">No tests logged yet.</span>'}
 function renderSens(d){
   $("sensResult").innerHTML=`<p class="good">${d.confidence==="community"?`Community-tuned profile (${d.communitySamples} similar players)`:"Model-estimated profile"} — ${escapeHtml(d.summary.device)} • ${escapeHtml(d.summary.style)}${d.summary.ppi?` • ≈${d.summary.ppi} PPI`:""} • ${d.summary.refresh} Hz • ${d.summary.fps} FPS${d.summary.chipset?` • ${escapeHtml(d.summary.chipset)}`:""}${d.summary.gpu?` • ${escapeHtml(d.summary.gpu)}`:""}</p>
   <div class="grid" id="sensTiles">${sensTiles()}</div>
@@ -224,15 +271,15 @@ function renderSens(d){
   <div id="drillResult" style="margin-top:8px"></div>
   <hr style="border-color:#253653;margin:18px 0">
   <h3>Training Ground calibration — goal ${Math.round(d.target*100)}% headshots</h3>
-  <p class="muted">Pick one scope, use the same weapon and distance, fire 20 shots at a bot's head, then enter the result. Repeat until the target is met.</p>
+  <p class="muted">Pick one scope, use the same weapon and distance, fire at least 50 shots at a bot's head, then enter the result. Repeat until the target is met.</p>
   <div class="form-grid">
   <div><label>Scope tested</label><select id="calScope"><option value="0,1">General + Red Dot</option><option value="2">2× Scope</option><option value="3">4× Scope</option><option value="4">AWM / Sniper</option><option value="5">Free Look</option><option value="0,1,2,3,4,5">All</option></select></div>
   <div><label>What did the crosshair do?</label><select id="calPattern"><option value="over">Overshot / went above the head</option><option value="under">Stopped short / below the head</option><option value="shaky">Reached it but shook</option><option value="good">Controlled and consistent</option></select></div>
-  <div><label>Shots fired</label><input id="calShots" type="number" min="10" max="500" value="20"></div>
+  <div><label>Shots fired</label><input id="calShots" type="number" min="50" max="500" value="50"></div>
   <div><label>Headshots landed</label><input id="calHits" type="number" min="0" max="500" value="10"></div></div>
   <button onclick="calibrateSens()" style="margin-top:12px">Calibrate from my test</button>
   <div id="calibrationResult" style="margin-top:10px"></div>
-  <h3 style="margin-top:16px">Recent tests <small>(line = 90% goal)</small></h3><div id="hsLog"></div>
+  <h3 style="margin-top:16px">Recent tests <small>(line = 98% goal)</small></h3><div id="hsLog"></div>
   <small>No slider value can guarantee a hit rate: ping, FPS, touch latency and practice also decide it. This tool measures your real result and adjusts toward the goal.</small>`;
   renderLog();
 renderRel(d.reliability);
