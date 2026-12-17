@@ -9,15 +9,16 @@
  *                is converted into a documented adjustment. Every adjustment is returned in
  *                `factors` so the user can see why the numbers moved.
  * calibrate() -> closed-loop tuning from the user's own Training Ground result (aim pattern plus
- *                headshots out of shots). Step size scales with the gap to the 90 % goal and halves
+ *                headshots out of shots). Step size scales with the gap to the 98 % goal and halves
  *                whenever the direction flips, so values converge instead of oscillating.
  *
  * Nothing here can guarantee a hit rate: sliders only remove the "settings" part of the error.
- * The 90 % figure is therefore a measured target (calibrate() reports it), not a promise.
+ * The 98 % figure is therefore a measured target (calibrate() reports it), not a promise.
  */
 
 const SCOPES = ["General", "Red Dot", "2× Scope", "4× Scope", "AWM / Sniper", "Free Look"];
-const TARGET_ACCURACY = 0.9;
+const TARGET_ACCURACY = 0.98;
+const MIN_ACCURACY_SHOTS = 50;
 const DEFAULT_MAX = 200;
 const ALLOWED_MAX = ["100", "200"];
 // How strongly each scope reacts to a device-wide adjustment (zoomed scopes need smaller moves).
@@ -175,7 +176,7 @@ function performanceScores(tests = []) {
 /**
  * Reliability score /10 — how much real evidence backs a profile. NOT a hit-rate prediction.
  * model baseline 3 + device detail completeness (0-2) + community data (0-2.5)
- * + personal aim drill (1.5) + calibration rounds (0.5 / 1) + verified 90% (2). Capped at 10.
+ * + personal aim drill (1.5) + calibration rounds (0.5 / 1) + verified 98% (2). Capped at 10.
  */
 function reliability(e) {
   const completeness = clamp(Number(e.completeness) || 0, 0, 1);
@@ -187,15 +188,15 @@ function reliability(e) {
     { label: `Community data${n >= 3 ? ` (${n} similar players)` : ""}`, pts: n >= 3 ? round1(1 + 1.5 * Math.min(1, Math.log(n / 3) / Math.log(10))) : 0, max: 2.5 },
     { label: "Personal aim drill", pts: e.drill ? 1.5 : 0, max: 1.5 },
     { label: "Training Ground calibration rounds", pts: rounds >= 2 ? 1 : rounds >= 1 ? 0.5 : 0, max: 1 },
-    { label: "90% headshots verified by you (confirmed = two passing tests in a row)", pts: e.confirmed ? 2 : e.targetMet ? 1 : 0, max: 2 }
+    { label: "98% headshots verified by you (confirmed = two passing 50-shot tests in a row)", pts: e.confirmed ? 2 : e.targetMet ? 1 : 0, max: 2 }
   ];
   const score = round1(Math.min(10, parts.reduce((a, p) => a + p.pts, 0)));
   const next = [];
   if (completeness < 1) next.push("Fill in screen size, touch sampling rate, resolution and model for a tighter starting profile (up to +2).");
   if (!e.drill) next.push("Run the aim drill (+1.5).");
   if (rounds < 2) next.push("Run Training Ground calibration rounds (+0.5 to +1).");
-  if (!e.targetMet) next.push("Reach 90% headshots in a 20-shot test with controlled aim (+1).");
-  else if (!e.confirmed) next.push("Repeat the 20-shot test without changing values to confirm it was not luck (+1).");
+  if (!e.targetMet) next.push("Reach 98% headshots in a 50-shot test with controlled aim (+1).");
+  else if (!e.confirmed) next.push("Repeat the 50-shot test without changing values to confirm it was not luck (+1).");
   return { score, parts, next };
 }
 
@@ -235,7 +236,7 @@ function drill(raw) {
 
 const median = arr => { const a = arr.slice().sort((x, y) => x - y), m = a.length >> 1; return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2; };
 
-// Normalised key used to store / look up profiles that reached the 90% goal on a similar device.
+// Normalised key used to store / look up profiles that reached the calibration target on a similar device.
 function profileKey(raw) {
   const d = normaliseInput(raw);
   return { deviceType: d.type, max: d.maxSlider, style: d.style, skill: d.skill, grip: d.isMouse ? "-" : d.grip,
@@ -316,7 +317,7 @@ function generate(raw, community) {
       if (m !== null) sl.value = clamp(Math.round(sl.value * (1 - w) + m * w), 0, d.maxSlider);
     });
     confidence = "community";
-    factors.push({ label: `Community data: ${community.n} players on similar devices reached the 90% goal`, effect: `${Math.round(w * 100)}% weight` });
+    factors.push({ label: `Community data: ${community.n} players on similar devices reached the calibration target`, effect: `${Math.round(w * 100)}% weight` });
   }
 
   const notes = [];
@@ -327,7 +328,7 @@ function generate(raw, community) {
   if (d.fps <= 35) notes.push("Low in-game FPS is the biggest accuracy limiter on this device. Use Smooth graphics before tuning further.");
   if (!d.isMouse && d.touchAssumed) notes.push("Touch sampling rate was estimated from your refresh rate. Enter the real value (from the phone's spec sheet) for a tighter profile.");
   notes.push(confidence === "community"
-    ? "Starting values are blended with profiles that real players on similar devices tuned to 90%. Still run the Training Ground calibration below to fit your own aim."
+    ? "Starting values are blended with profiles that real players on similar devices tuned through calibration. Still run the Training Ground calibration below to fit your own aim."
     : "No proven profiles exist yet for a device like yours, so these are model estimates. Run the Training Ground calibration below: your result also helps future players with similar devices.");
 
   return {
@@ -370,7 +371,7 @@ function calibrate(raw) {
 
   const accuracy = headshots / shots;
   const gap = Math.max(0, TARGET_ACCURACY - accuracy);
-  const targetMet = shots >= 10 && accuracy >= TARGET_ACCURACY && pattern === "good";
+  const targetMet = shots >= MIN_ACCURACY_SHOTS && accuracy >= TARGET_ACCURACY && pattern === "good";
   const lowerBound = wilsonLower(headshots, shots);
   const prevStreak = Math.max(0, Math.min(10, Math.floor(Number((raw.evidence || {}).streak) || 0)));
   const streak = targetMet ? prevStreak + 1 : 0;
@@ -397,9 +398,9 @@ function calibrate(raw) {
       ? `Confirmed: two passing tests in a row (latest ${accText}; ${lb}). Keep these values for ${names}.`
       : `Target reached: ${accText} headshots with controlled aim (${lb} from ${shots} shots). Repeat the test without changing values to confirm.`;
   } else if (pattern === "good") {
-    message = shots < 10
-      ? `Aim feels right, but ${shots} shots is too few to judge. Fire at least 10–20 and enter the result.`
-      : `Aim pattern is fine but accuracy is ${accText}, below the 90% goal. Sensitivity is no longer the main limiter: practise the same drill, check ping/FPS, and retest. No change made.`;
+    message = shots < MIN_ACCURACY_SHOTS
+      ? `Aim feels right, but ${shots} shots is too few to verify the 98% target. Test at least ${MIN_ACCURACY_SHOTS} shots and enter the result.`
+      : `Aim pattern is fine but accuracy is ${accText}, below the 98% goal. Sensitivity is no longer the main limiter: practise the same drill, check ping/FPS, and retest. No change made.`;
   } else {
     message = `${accText} accuracy. ${delta < 0 ? "Lowered" : "Raised"} ${names} by ${Math.abs(delta)}. Retest the same weapon and distance.`;
   }

@@ -94,7 +94,7 @@ function premiumRoute(handler) {
   };
 }
 
-// Profiles that reached the 90% goal, used to start similar devices from proven values.
+// Profiles that passed the current measured calibration target, used to start similar devices from tested values.
 async function findCommunity(k) {
   const lo = k.metric * 0.9, hi = k.metric * 1.1;
   const base = "SELECT sliders FROM tuned_profiles WHERE device_type=$1 AND max_slider=$2 AND style=$3 AND fps=$4 AND metric BETWEEN $5 AND $6";
@@ -159,7 +159,7 @@ app.post("/api/sensitivity/calibrate", premiumRoute(async (b, keyRow) => {
   }
   // Only confirmed successes (two passing 20+ shot tests in a row) that look plausible feed community data.
   const i = b.input;
-  if (result.confirmed && i.device && Number(i.shots) >= 20) {
+  if (result.confirmed && i.device && Number(i.shots) >= 50) {
     try {
       const tested = i.scopes.map(Number);
       if (sensitivity.plausible(i.device, tested, result.sliders)) await saveTuned(keyRow, i.device, tested, result.sliders);

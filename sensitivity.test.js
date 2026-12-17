@@ -62,10 +62,10 @@ test("bigger accuracy gap => bigger step; direction flip halves the step", () =>
   assert.ok(Math.abs(flipped.delta) < Math.abs(first.delta));
 });
 
-test("90% target only met with controlled aim and enough shots", () => {
-  assert.strictEqual(cal({ pattern: "good", headshots: 18 }).targetMet, true);
-  assert.strictEqual(cal({ pattern: "good", headshots: 17 }).targetMet, false);
-  assert.strictEqual(cal({ pattern: "good", shots: 5, headshots: 5 }).targetMet, false);
+test("98% target only met with controlled aim and at least 50 shots", () => {
+  assert.strictEqual(cal({ pattern: "good", shots: 50, headshots: 49 }).targetMet, true);
+  assert.strictEqual(cal({ pattern: "good", shots: 50, headshots: 48 }).targetMet, false);
+  assert.strictEqual(cal({ pattern: "good", shots: 20, headshots: 20 }).targetMet, false);
   assert.strictEqual(cal({ pattern: "over", headshots: 19 }).targetMet, false);
 });
 
@@ -74,12 +74,12 @@ test("calibration converges on a simulated player", () => {
   const ideal = 77, acc = v => Math.max(0.1, 1 - Math.abs(v - ideal) * 0.035);
   let s = [90, 85, 80, 74, 68, 80], last = 0, met = false;
   for (let i = 0; i < 12 && !met; i++) {
-    const a = acc(s[0]), shots = 20, hs = Math.round(a * shots);
+    const a = acc(s[0]), shots = 50, hs = Math.round(a * shots);
     const pattern = s[0] > ideal + 1 ? "over" : s[0] < ideal - 1 ? "under" : "good";
     const r = calibrate({ sliders: s, scopes: [0], pattern, shots, headshots: hs, lastDelta: last });
     s = r.sliders; if (r.delta) last = r.delta; met = r.targetMet;
   }
-  assert.ok(met, "should reach the 90% goal within 12 rounds, ended at " + s[0]);
+  assert.ok(met, "should reach the 98% goal within 12 rounds, ended at " + s[0]);
 });
 
 test("rejects invalid calibration input", () => {
@@ -182,8 +182,8 @@ test("wilson lower bound: small lucky samples are discounted, big samples approa
   assert.strictEqual(wilsonLower(0, 0), 0);
 });
 
-test("a 90% pass counts once; two in a row confirm; a failure resets the streak", () => {
-  const base = { sliders: [90, 85, 80, 74, 68, 80], scopes: [0, 1], pattern: "good", shots: 20, headshots: 19 };
+test("a 98% pass over 50 shots counts once; two in a row confirm; a failure resets the streak", () => {
+  const base = { sliders: [90, 85, 80, 74, 68, 80], scopes: [0, 1], pattern: "good", shots: 50, headshots: 49 };
   const one = calibrate({ ...base, evidence: { streak: 0 } });
   assert.ok(one.targetMet && !one.confirmed && one.streak === 1 && /Repeat the test/.test(one.message));
   const two = calibrate({ ...base, evidence: { streak: 1 } });
