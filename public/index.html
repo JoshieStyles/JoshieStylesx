@@ -56,6 +56,10 @@ small{color:var(--muted)}footer{color:var(--muted);font-size:12px;text-align:cen
 </main>
 <script>
 let currentKey="";
+window.NivoxDragProfiles=(values,max)=>({
+ short:{label:"Short drag",description:"Slightly more responsive for compact thumb movement.",sliders:values.map((v,i)=>i<=1?Math.min(max,Math.round(v*1.03)):v)},
+ long:{label:"Long drag",description:"Slightly calmer for longer swipes and steadier tracking.",sliders:values.map((v,i)=>i<=1?Math.max(0,Math.round(v*0.97)):v)}
+});
 const $=id=>document.getElementById(id);
 async function api(url,options={}){const r=await fetch(url,{...options,headers:{"Content-Type":"application/json",...(options.headers||{})}});const data=await r.json();if(!r.ok)throw Error(data.error||"Request failed");return data}
 async function activate(){const key=$("activationKey").value.trim();$("gateMsg").textContent="Checking key…";try{const d=await api("/api/activate",{method:"POST",body:JSON.stringify({key})});currentKey=key;$("gate").classList.add("hidden");$("dashboard").classList.remove("hidden");$("expiry").textContent="Access expires: "+new Date(d.expiresAt).toLocaleString();}catch(e){$("gateMsg").textContent=e.message}}
@@ -240,6 +244,18 @@ async function makeSens(){
   try{const d=await sensApi("/api/sensitivity/generate",readSensForm());sensState={sliders:d.sliders.map(s=>s.value),lastDelta:0,max:d.summary.max,device:readSensForm(),evidence:{drill:false,rounds:0,streak:0,confirmed:false,targetMet:false,communityN:d.confidence==="community"?d.communitySamples:0}};renderSens(d)}
   catch(e){$("sensResult").innerHTML=`<p class="msg">${escapeHtml(e.message)}</p>`}
 }
+function renderDragProfiles(){
+  const p=sensState.dragProfiles||{};
+  $("dragProfiles").innerHTML=["short","long"].map(k=>{const x=p[k];return `<div class="tile"><strong>${x.label}</strong><div class="muted">${x.description}</div><p>General: <b>${x.sliders[0]}</b> · Red Dot: <b>${x.sliders[1]}</b></p><button class="secondary" onclick="applyDragProfile('${k}')">Use ${k} drag</button></div>`}).join("");
+}
+function applyDragProfile(kind){
+  const p=sensState.dragProfiles&&sensState.dragProfiles[kind];
+  if(!p)return;
+  sensState.sliders=p.sliders.slice();sensState.lastDelta=0;
+  sensState.evidence.streak=0;sensState.evidence.targetMet=false;sensState.evidence.confirmed=false;
+  updateTiles();
+  $("calibrationResult").innerHTML=`<p class="muted">${kind==="short"?"Short":"Long"}-drag profile applied. Run a fresh Training Ground test; previous pass streak reset.</p>`;
+}
 function sensTiles(){return sensState.sliders.map((v,i)=>`<div class="tile"><strong>${SENS_SCOPES[i]}</strong><span class="sens-val" style="font-size:28px;color:#58a6ff;font-weight:700">${v}</span><div class="muted"> / ${sensState.max}</div></div>`).join("")}
 function readLog(){try{return JSON.parse(localStorage.getItem("nivox_hs_log")||"[]")}catch(e){return[]}}
 function writeLog(a){try{localStorage.setItem("nivox_hs_log",JSON.stringify(a.slice(-8)))}catch(e){}}
@@ -247,6 +263,9 @@ function renderLog(){const l=readLog();$("hsLog").innerHTML=l.length?l.slice().r
 function renderSens(d){
   $("sensResult").innerHTML=`<p class="good">${d.confidence==="community"?`Community-tuned profile (${d.communitySamples} similar players)`:"Model-estimated profile"} — ${escapeHtml(d.summary.device)} • ${escapeHtml(d.summary.style)}${d.summary.ppi?` • ≈${d.summary.ppi} PPI`:""} • ${d.summary.refresh} Hz • ${d.summary.fps} FPS${d.summary.chipset?` • ${escapeHtml(d.summary.chipset)}`:""}${d.summary.gpu?` • ${escapeHtml(d.summary.gpu)}`:""}</p>
   <div class="grid" id="sensTiles">${sensTiles()}</div>
+  <h3 style="margin-top:16px">Separate drag tuning</h3>
+  <p class="muted">Choose the swipe length you use most. These are conservative alternatives for General and Red Dot only; test each with the same weapon and distance before keeping it.</p>
+  <div class="grid" id="dragProfiles"></div>
   <div id="relBox" class="relbox"></div>
   <div class="grid" id="performanceScores">
   <div class="tile">
@@ -281,6 +300,8 @@ function renderSens(d){
   <div id="calibrationResult" style="margin-top:10px"></div>
   <h3 style="margin-top:16px">Recent tests <small>(line = 98% goal)</small></h3><div id="hsLog"></div>
   <small>No slider value can guarantee a hit rate: ping, FPS, touch latency and practice also decide it. This tool measures your real result and adjusts toward the goal.</small>`;
+  sensState.dragProfiles=window.NivoxDragProfiles?window.NivoxDragProfiles(sensState.sliders,sensState.max):sensState.dragProfiles;
+  renderDragProfiles();
   renderLog();
 renderRel(d.reliability);
 refreshPerformanceScores();
@@ -329,7 +350,7 @@ renderLog();
 refreshPerformanceScores();
   }catch(e){$("calibrationResult").innerHTML=`<p class="msg">${escapeHtml(e.message)}</p>`}
 }
-function updateTiles(){document.querySelectorAll("#sensTiles .sens-val").forEach((el,i)=>el.textContent=sensState.sliders[i])}
+function updateTiles(){sensState.dragProfiles=window.NivoxDragProfiles?window.NivoxDragProfiles(sensState.sliders,sensState.max):sensState.dragProfiles;renderDragProfiles();document.querySelectorAll("#sensTiles .sens-val").forEach((el,i)=>el.textContent=sensState.sliders[i])}
 function renderRel(r){
   $("relBox").innerHTML=`<div class="row"><span class="relscore">${r.score.toFixed(1)}<small> / 10</small></span><span class="muted" style="flex:1;min-width:180px">Profile reliability: how much real evidence backs these numbers. It is not a hit-rate prediction.</span></div>
   <div class="relbar"><i style="width:${r.score*10}%"></i></div>
