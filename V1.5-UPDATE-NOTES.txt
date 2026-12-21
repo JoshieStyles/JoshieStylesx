@@ -1,0 +1,17 @@
+NivØx Sensi v1.5 — control tuning update
+
+- Added separate Short Drag and Long Drag profile alternatives.
+- Short Drag makes a conservative +3% adjustment to General and Red Dot.
+- Long Drag makes a conservative -3% adjustment to General and Red Dot.
+- Other scopes remain unchanged; values are capped to the selected in-game range.
+- Applying either alternative resets the prior calibration pass streak. A fresh
+  Training Ground test is required before treating the profile as validated.
+- Existing device-aware generation, display/touch/FPS inputs, calibration,
+  activation keys, admin controls, persistence and interface are retained.
+
+Limitations:
+- Browser software cannot directly measure in-game tracking, touch latency,
+  actual panel refresh behaviour under load, or headshot performance.
+- Refresh rate and touch sampling inputs must be verified for the exact device
+  variant. Gameplay feedback remains the source of calibration.
+- No sensitivity profile guarantees headshots or a 9.5/10 control score.

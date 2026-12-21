@@ -356,6 +356,25 @@ function generate(raw, community) {
   };
 }
 
+
+/**
+ * Short/long drag alternatives. Short swipes receive a small responsiveness lift;
+ * long swipes receive a small control bias. The adjustment is deliberately capped
+ * at 4% and never changes zoomed scopes, so it cannot create extreme values.
+ */
+function dragProfiles(sliders, max = DEFAULT_MAX) {
+  if (!Array.isArray(sliders) || sliders.length !== SCOPES.length) throw bad("Current sensitivity values are missing.");
+  const cap = Number(oneOf(max, "Slider maximum", ALLOWED_MAX, String(DEFAULT_MAX)));
+  const values = sliders.map((v, i) => num(v, SCOPES[i], 0, cap));
+  const adjust = (factor) => values.map((v, i) =>
+    i <= 1 ? clamp(Math.round(v * factor), 0, cap) : v
+  );
+  return {
+    short: { label: "Short drag", description: "Slightly more responsive for compact thumb movement.", sliders: adjust(1.03) },
+    long: { label: "Long drag", description: "Slightly calmer for longer swipes and steadier tracking.", sliders: adjust(0.97) }
+  };
+}
+
 function calibrate(raw) {
   if (!raw || typeof raw !== "object") throw bad("Missing calibration data.");
   if (!Array.isArray(raw.sliders) || raw.sliders.length !== SCOPES.length) throw bad("Current sensitivity values are missing.");
@@ -430,6 +449,7 @@ function summariseFirstTests(rows) {
 module.exports = {
   summariseFirstTests,
   generate,
+  dragProfiles,
   calibrate,
   drill,
   reliability,
