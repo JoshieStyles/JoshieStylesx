@@ -24,6 +24,13 @@ const pool = new Pool({
   max: 5
 });
 
+app.use((req, res, next) => {
+  res.set("X-Content-Type-Options", "nosniff");
+  res.set("Referrer-Policy", "no-referrer");
+  res.set("X-Frame-Options", "DENY");
+  res.set("Content-Security-Policy", "frame-ancestors 'none'; base-uri 'self'; object-src 'none'");
+  next();
+});
 app.use(express.json({ limit: "20kb" }));
 app.use(express.static(path.join(__dirname, "public")));
 
@@ -52,7 +59,117 @@ async function checkKey(rawKey) {
   return { row, expiresAt };
 }
 
-app.post("/api/activate", async (req, res) => {
+// Device proof-of-possession: every activation and premium API call must be signed
+// by the private key whose certificate chain was verified during Android enrollment.
+async function requireVerifiedDevice(req, res, next) {
+  try {
+    const deviceId = req.get("x-nvx-device") || "";
+    const timestamp = req.get("x-nvx-timestamp") || "";
+    const nonce = req.get("x-nvx-nonce") || "";
+    const signature = req.get("x-nvx-signature") || "";
+    if (!/^[0-9a-f-]{36}$/i.test(deviceId) || !/^\d{13}$/.test(timestamp) ||
+        !/^[A-Za-z0-9_-]{16,80}$/.test(nonce) || !signature || signature.length > 512) {
+      return res.status(401).json({ error: "Official app device verification is required." });
+    }
+    const now = Date.now();
+    const ts = Number(timestamp);
+    if (!Number.isSafeInteger(ts) || Math.abs(now - ts) > 60_000) {
+      return res.status(401).json({ error: "Device request expired. Reopen the app and try again." });
+    }
+    const found = await pool.query(
+      "SELECT public_key_spki FROM app_devices WHERE id=$1 AND revoked_at IS NULL", [deviceId]
+    );
+    if (!found.rowCount) return res.status(401).json({ error: "This device is not registered." });
+    const bodyText = JSON.stringify(req.body || {});
+    const bodyHash = hash(bodyText);
+    const canonical = [req.method.toUpperCase(), req.path, timestamp, nonce, bodyHash].join("\n");
+    const publicKey = crypto.createPublicKey({ key: Buffer.from(found.rows[0].public_key_spki, "base64"), format: "der", type: "spki" });
+    const ok = crypto.verify("sha256", Buffer.from(canonical), publicKey, Buffer.from(signature, "base64"));
+    if (!ok) return res.status(401).json({ error: "Device signature is invalid." });
+    // Insert nonce only after signature verification. The unique key makes replays fail.
+    await pool.query("INSERT INTO app_device_nonces(device_id, nonce, created_at) VALUES($1,$2,now())", [deviceId, nonce]);
+    req.nvxDeviceId = deviceId;
+    next();
+  } catch (e) {
+    if (e && e.code === "23505") return res.status(401).json({ error: "Replayed device request rejected." });
+    console.error("device request verification failed", e);
+    return res.status(503).json({ error: "Device verification is temporarily unavailable." });
+  }
+}
+
+// Hardware-attestation bootstrap. Challenges are one-use, short-lived, and verified
+// by the private JVM verifier before a device is registered.
+const ATTESTATION_VERIFIER_URL = process.env.ATTESTATION_VERIFIER_URL;
+const ATTESTATION_SHARED_SECRET = process.env.NVX_VERIFIER_SHARED_SECRET;
+
+app.post("/api/device/challenge", async (req, res) => {
+  try {
+    if (!ATTESTATION_VERIFIER_URL || !ATTESTATION_SHARED_SECRET) {
+      return res.status(503).json({ error: "Device verification is not configured." });
+    }
+    const id = crypto.randomUUID();
+    const challenge = crypto.randomBytes(32).toString("base64");
+    await pool.query(
+      `INSERT INTO app_device_challenges (id, challenge, expires_at)
+       VALUES ($1, $2, now() + interval '3 minutes')`, [id, challenge]
+    );
+    res.set("Cache-Control", "no-store").json({ challengeId: id, challenge });
+  } catch (e) {
+    console.error("device challenge failed", e);
+    res.status(500).json({ error: "Could not start device verification." });
+  }
+});
+
+app.post("/api/device/attest", async (req, res) => {
+  const client = await pool.connect();
+  try {
+    const { challengeId, certificateChain } = req.body || {};
+    if (typeof challengeId !== "string" || !Array.isArray(certificateChain) || certificateChain.length < 2 || certificateChain.length > 8) {
+      return res.status(400).json({ error: "Invalid attestation request." });
+    }
+    await client.query("BEGIN");
+    const found = await client.query(
+      `SELECT challenge FROM app_device_challenges
+       WHERE id=$1 AND used_at IS NULL AND expires_at > now() FOR UPDATE`, [challengeId]
+    );
+    if (!found.rowCount) {
+      await client.query("ROLLBACK");
+      return res.status(403).json({ error: "Challenge expired or already used." });
+    }
+    const challenge = found.rows[0].challenge;
+    await client.query("COMMIT");
+
+    const verifyResponse = await fetch(new URL("/verify", ATTESTATION_VERIFIER_URL), {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-NVX-VERIFY-SECRET": ATTESTATION_SHARED_SECRET },
+      body: JSON.stringify({ challenge, certificateChain }),
+      signal: AbortSignal.timeout(15000)
+    });
+    const verified = await verifyResponse.json().catch(() => ({}));
+    if (!verifyResponse.ok || verified.verified !== true || !verified.publicKeySpki) {
+      return res.status(403).json({ error: "Device attestation rejected." });
+    }
+    const consume = await pool.query(
+      "UPDATE app_device_challenges SET used_at=now() WHERE id=$1 AND used_at IS NULL AND expires_at > now() RETURNING id", [challengeId]
+    );
+    if (!consume.rowCount) return res.status(403).json({ error: "Challenge expired or already used." });
+    const deviceId = crypto.randomUUID();
+    await pool.query(
+      `INSERT INTO app_devices (id, public_key_spki, security_level, verified_boot_state, device_locked, created_at)
+       VALUES ($1,$2,$3,$4,$5,now())`,
+      [deviceId, verified.publicKeySpki, verified.securityLevel, verified.verifiedBootState, verified.deviceLocked]
+    );
+    res.set("Cache-Control", "no-store").json({ registered: true, deviceId });
+  } catch (e) {
+    if (client) { try { await client.query("ROLLBACK"); } catch (_) {} }
+    console.error("device attestation failed", e);
+    res.status(503).json({ error: "Device verification is temporarily unavailable." });
+  } finally {
+    client.release();
+  }
+});
+
+app.post("/api/activate", requireVerifiedDevice, async (req, res) => {
   try {
     const check = await checkKey(req.body.key);
     if (check.error) return res.status(check.status).json({ error: check.error });
@@ -116,16 +233,16 @@ async function saveTuned(keyRow, device, tested, sliders) {
   );
 }
 
-app.post("/api/sensitivity/generate", premiumRoute(async b => {
+app.post("/api/sensitivity/generate", requireVerifiedDevice, premiumRoute(async b => {
   const key = sensitivity.profileKey(b.input); // validates the input
   let community = null;
   try { community = await findCommunity(key); } catch (e) { console.error("community lookup failed", e.message); }
   return sensitivity.generate(b.input, community);
 }));
 
-app.post("/api/sensitivity/drill", premiumRoute(b => sensitivity.drill(b.input)));
+app.post("/api/sensitivity/drill", requireVerifiedDevice, premiumRoute(b => sensitivity.drill(b.input)));
 
-app.post("/api/sensitivity/scores", premiumRoute(b => {
+app.post("/api/sensitivity/scores", requireVerifiedDevice, premiumRoute(b => {
   const tests = b.input && b.input.tests;
 
   if (!Array.isArray(tests)) {
@@ -143,7 +260,7 @@ app.post("/api/sensitivity/scores", premiumRoute(b => {
   return sensitivity.performanceScores(tests);
 }));
 
-app.post("/api/sensitivity/calibrate", premiumRoute(async (b, keyRow) => {
+app.post("/api/sensitivity/calibrate", requireVerifiedDevice, premiumRoute(async (b, keyRow) => {
   const result = sensitivity.calibrate(b.input);
   // Record the FIRST test of a freshly generated profile (before any calibration change) so real starting accuracy can be measured.
   const ev0 = b.input.evidence || {};
@@ -273,6 +390,35 @@ async function start() {
       PRIMARY KEY (key_id, device_type, max_slider, style, skill, source, drill)
     )
   `);
+  await pool.query(`
+    CREATE TABLE IF NOT EXISTS app_device_challenges (
+      id UUID PRIMARY KEY,
+      challenge TEXT NOT NULL,
+      expires_at TIMESTAMPTZ NOT NULL,
+      used_at TIMESTAMPTZ
+    )
+  `);
+  await pool.query(`
+    CREATE TABLE IF NOT EXISTS app_devices (
+      id UUID PRIMARY KEY,
+      public_key_spki TEXT NOT NULL,
+      security_level TEXT NOT NULL,
+      verified_boot_state TEXT NOT NULL,
+      device_locked BOOLEAN NOT NULL,
+      created_at TIMESTAMPTZ NOT NULL
+    )
+  `);
+  await pool.query("ALTER TABLE app_devices ADD COLUMN IF NOT EXISTS revoked_at TIMESTAMPTZ");
+  await pool.query(`
+    CREATE TABLE IF NOT EXISTS app_device_nonces (
+      device_id UUID NOT NULL REFERENCES app_devices(id) ON DELETE CASCADE,
+      nonce TEXT NOT NULL,
+      created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+      PRIMARY KEY(device_id, nonce)
+    )
+  `);
+  await pool.query("CREATE INDEX IF NOT EXISTS app_device_nonces_created ON app_device_nonces(created_at)");
+  await pool.query("DELETE FROM app_device_nonces WHERE created_at < now() - interval '10 minutes'");
   await pool.query("CREATE INDEX IF NOT EXISTS tuned_lookup ON tuned_profiles (device_type, max_slider, style, fps, metric)");
   app.listen(PORT, "0.0.0.0", () => console.log(`NivØx Premium listening on ${PORT}`));
 }
